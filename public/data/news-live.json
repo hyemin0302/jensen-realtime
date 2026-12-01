@@ -1,34 +1,144 @@
 {
-  "updatedAt": "2026-12-01T03:25:06.830Z",
-  "count": 17,
+  "updatedAt": "2026-12-01T21:43:28.922Z",
+  "count": 26,
   "items": [
     {
-      "s": "동아일보",
-      "t": "불륜 스캔들 끝에 복귀한 젠슨 황, 이번엔 美 의회로…5가지 쟁점",
-      "d": "중국 스파이 의혹 여성과의 불륜 스캔들 끝에 복귀한 젠슨 황 엔비디아 CEO가 미국 의회에 출석한다. AI 반도체의 중국 유입 의혹과 내부 보안, 트럼프 대통령과의 관계, 상무부 수사 이관, 수출 규제 강화 등 5가지 쟁점을 살펴봤다.",
-      "u": "https://www.donga.com/news/Inter/article/all/20261201/135121088/2",
-      "m": "12. 01. AM 02:50",
-      "ts": 1796093420000,
+      "s": "조선일보",
+      "t": "젠슨 황 또 엄호 나선 트럼프 “진실해 보여…시장도 내가 옳았다고 해”",
+      "d": "",
+      "u": "https://www.chosun.com/international/international_general/2026/12/02/LVAFK5MKFRBTZO4YQODOJ3MILA/",
+      "m": "12. 01. PM 09:36",
+      "ts": 1796160972000,
       "stocks": [],
-      "fullText": "최현정 기자 구독"
+      "fullText": ""
     },
     {
-      "s": "한국경제",
-      "t": "복귀한 지 얼마나 됐다고…젠슨 황 '내년 3월 퇴진설' 나와",
-      "d": "",
-      "u": "https://www.hankyung.com/article/202612010879g",
-      "m": "12. 01. AM 02:19",
-      "ts": 1796091560000,
+      "s": "CNBC Tech",
+      "t": "Howard Lutnick no longer expected to testify before Senate on Nvidia chips",
+      "d": "The commerce secretary had previously agreed to appear at a Senate hearing following bipartisan pressure stemming from the Nvidia and Jensen Huang saga.",
+      "u": "https://www.nbcnews.com/politics/trump-administration/howard-lutnick-no-longer-expected-testify-senate-nvidia-chips-rcna612250",
+      "m": "12. 01. PM 09:30",
+      "ts": 1796160643000,
       "stocks": [],
-      "fullText": "국제 한경 PREMIUM9 AI를 넘어서는 성공투자 구독하기 AI 추천 뉴스 AI 추천 뉴스 팝업 닫기 복귀한 지 얼마나 됐다고…젠슨 황 '내년 3월 퇴진설' 나와 입력 2026.12.01 11:19 수정 2026.12.01 11:19 기사 스크랩 기사 스크랩 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 댓글 댓글 광고 없이 보기 광고 없이 보기 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 기사 공유 공유 글자크기 조절 글자크기 프린트 프린트 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 홍민성 기자 구독하기 --> 구글 검색 선호 출처로 추가 Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 포브스 기고문서 젠슨 황 재퇴진 가능성 제기 짐 오스만 \"내년 3월 퇴진에 돈 걸겠다\" 사진=로이터연합 엔비디아 최고경영자(CEO)로 복귀한 젠슨 황이 내년 3월 말까지 다시 자리에서 물러날 수 있다는 관측이 나왔다. 미국 의회의 압박과 인공지능(AI) 반도체 수출 규제, 기업 지배구조를 둘러싼 논란이 여전해 황 CEO의 복귀가 경영 불확실성 해소로 이어지기는 어렵다는 분석이다. 미국 경제매체 포브스에 지난달 29일(현지시간) 기고한 투자 전문가 짐 오스만은 \"나는 젠슨 황이 2027년 3월 말까지 엔비디아 CEO 자리에서 물러나는 쪽에 돈을 걸겠다\"고 했다. 내부 정보를 확보한 것은 아니지만 30년 넘게 기업의 경영 변화에 투자해 온 경험에 비춰 이같이 판단했다고 주장했다. 오스만이 주목한 것은 황 CEO를 둘러싼 정치적 부담이다. 황 CEO는 1일 미국 하원 3개 위원회의 비공개 조사에 출석한 뒤 오는 3일 상원 은행위원회 공개 청문회에 참석할 예정이다. 오스만은 공화당과 민주당 양쪽에서 비판이 나오고 있다는 점을 들어 황 CEO의 복귀에 힘을 실어준 정치적 지원에도 한계가 있을 것으로 판단했다. 엔비디아 내부의 권한 배분도 황 CEO의 향후 거취를 가늠할 변수로 꼽았다. 경영진 교체에 앞서 기존 CEO의 권한이 축소되거나 업무 보고 체계가 바뀌는 사례가 적지 않았다는 설명이다. 향후 엔비디아가 어떤 인물을 주요 보직에 앉히고 어느 정도의 권한을 부여하는지 살펴봐야 한다고 했다. AI 반도체 수출 규제에 따른 실적 불확실성도 부담이다. 앞서 파이낸셜타임스(FT)는 엔비디아가 제조 협력사에 자사 반도체를 탑재한 서버의 말레이시아&middot;싱가포르&middot;태국&middot;인도네시아 출하를 중단하도록 지시했다고 보도했다. 오스만은 출하 지연이 데이터센터 사업자의 투자 수익성에 영향을 미치는 만큼 엔비디아의 실적에도 부담으로 작용할 가능성을 제기했다. 온라인 예측시장 폴리마켓에서는 지난 28일 기준 황 CEO의 퇴진이 내년 3월 말까지 발표될 확률을 21%, 내년 말까지 발표될 확률을 34%로 반영했다. 오스만은 실제 퇴진 가능성이 이보다 훨씬 높다고 봤다. 다만 엔비디아 이사회는 지난 23일 만장일치로 황 CEO의 복귀를 결정하면서 신임 의사를 밝혔다. 황 CEO와 관련한 독립이사회의 조사는 계속 진행하기로 했다. 하비 존스 엔비디아 이사회 의장은 당시 \"이사회는 젠슨이 엔비디아를 이끌 적임자이며 그의 복귀가 주주와 임직원, 협력사, 고객에게 최선의 이익이 된다고 믿는다\"고 밝혔다. 홍민성 한경닷컴 기자 mshong@hankyung.com 좋아요 싫어요 후속기사 원해요 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. ⓒ 한경닷컴, 무단전재 및 재배포 금지 한국경제 구독신청 한경 프리미엄9 구독신청 홍민성 기자 홍민성 기자는 한국경제 한경닷컴에서 반도체·전자·AI·이동통신·플랫폼·게임 등 글로벌 테크 산업의 최전선을 취재하고 있습니다. 개인 연재 '테토남(테크 스토리 전해주는 남자)', 팀 연재 '테크로그'에서 최신 테크 산업 이슈를 다루고 있습니다. 단순한 신제품 출시나 업황을 넘어, 기술 혁신의 이면에 숨겨진 사람들의 이야기와 생생한 산업 현장의 맥락을 독자에게 쉽게 전달하는 데 집중합니다. 국회에서 법안과 정책을 취재했던 경험을 바탕으로, 글로벌 기술 패권 경쟁 속에서 기업들이 마주하는 국내외 규제 이슈와 입법 리스크를 짚어내는 데도 관심이 많습니다. 신뢰할 수 있는 뉴스를 전하겠습니다. ADVERTISEMENT 관련 뉴스 1 \"대통령이 CEO까지 정하나\"…트럼프 나서자 뒤집힌 엔비디아 [영상] 도널드 트럼프 미국 대통령의 개입으로 젠슨 황 엔비디아 최고경영자(CEO)가 사임 11일 만에 회사로 복귀했다. 엔비디아 이사회가 황 CEO의 복귀 가능성을 일축한 지 엿새 만에 결정을 뒤집으면서다. 트럼프 대통령이... 2026.11.24 11:18 2 \"삼전닉스에 또 돈벼락 쏟아지나\"…엔비디아가 꺼낸 '비장의 카드' 엔비디아가 올해 3분기 매출을 전년보다 두 배 이상 늘리며 사상 최대 실적을 기록했다. 차세대 AI 플랫폼 베라 루빈의 출하까지 본격화하면서 삼성전자와 SK하이닉스에도 성장 기회가 열리고 있다는 분... 2026.11.18 15:32 3 젠슨 황 없으면 누가?…불륜 스캔들로 드러난 '치명적 약점' 젠슨 황 엔비디아 최고경영자(CEO)를 둘러싼 중국 정보기관 접근 의혹이 경영 승계 문제로까지 번지고 있다. 1993년 창업 이후 33년간 회사를 이끌어온 황 CEO를 대신할 후계자가 공개되지 않은 가운데 월가와 엔... 2026.11.10 15:52 ADVERTISEMENT 많이 본 뉴스 1 \"반값 할인에 이성 잃었다\"…나이키 매장 '쑥대밭' 2026.11.29 21:01 2 \"이거 사려고 1년 기다렸어요\"…43시간 만에 1000억 '잭팟' 2026.11.30 11:34 3 '12만원→7만원' 뚝뚝 떨어졌다…'캠핑계 에르메스' 무슨 일 2026.11.30 06:00 4 \"한 알에 커피 한잔 값인데\"…편의점서 인기 폭발한 과일 2026.11.28 06:00 5 돈 펑펑 쓰던 '사우디 왕세자' 이럴 줄은…'쇼크' 덮쳤다 2026.11.30 17:42 ADVERTISEMENT 이 시각 관심정보 AD ADVERTISEMENT --> ADVERTISEMENT"
+      "fullText": "BREAKING NEWS Dec. 1, 2026, 9:30 PM UTC Trump administration Trump administration Howard Lutnick no longer expected to testify before Senate on Nvidia chips The commerce secretary had previously agreed to appear at a Senate hearing following pressure from lawmakers on both sides of the aisle. Listen to this article with a free profile 00:00 00:00 Commerce Secretary Howard Lutnick has come under scrutiny over his handling of U.S. export chips. Bonnie Cash / Bloomberg via Getty Share Add NBC News to Google By Zara Morris and Raquel Coronell Uribe WASHINGTON — In an about-face, Commerce Secretary Howard Lutnick is no longer expected to testify before the Senate Banking Committee next week, according to a Republican member of the panel. “I understand that secretary of commerce was supposed to appear next week, and that he is no longer willing to appear,” Sen. John Kennedy, R-La., told reporters Tuesday. “I have heard that he has said, ‘I’m not coming,’ in which case we — I think that’s a huge mistake,” Kennedy said. “But it’s up to the secretary, in which case we would have to subpoena him, and I would vote to subpoena him.” NBC News has reached out to the Senate Banking Committee, the White House and the Commerce Department for comment. Lutnick had agreed to testify before the committee on Dec. 10 after bipartisan pressure, following national security concerns over Nvidia CEO Jensen Huang’s relationship with a woman U.S. intelligence believes to be a Chinese spy. Huang, who left the company only to be reinstated two weeks later after pressure from President Donald Trump, was on Capitol Hill Tuesday for a closed-door, transcribed interview with the leaders of the House Foreign Affairs Committee and the China Select Committee. In a prepared statement for the interview, Huang said that he did not believe he compromised national security or provided “sensitive or confidential information” to the alleged Chinese spy, Alice Huang. Jensen Huang pressed on national security concerns in closed-door testimony 13:44 Senate Banking Committee Chair Tim Scott, R-S.C., had asked both Huang and Lutnick to testify. He requested Lutnick participate in a public hearing to answer questions “regarding recent public reports about Nvidia and the Department of Commerce’s role that raises national security concerns.” A spokesperson for Lutnick previously told NBC News that Lutnick had “proactively agreed to appear voluntarily” before the Banking Committee. Lutnick has come under scrutiny over his handling of U.S. export chips, including from fellow Cabinet member Treasury Secretary Scott Bessent, who said he has not done enough to keep AI chips away from China. For Subscribers FOR SUBSCRIBERS Why Democratic senators chose to stick with Schumer, despite pressure to move on FOR SUBSCRIBERS Inside the fight between MLB players and owners as a lockout looms FOR SUBSCRIBERS The Data Dive: Where local race results defied national midterm trends FOR SUBSCRIBERS Anthropic discovers"
+    },
+    {
+      "s": "Bloomberg Tech",
+      "t": "Nvidia VP Who Is Said to Have Had Affair With Huang Is on Leave",
+      "d": "An Nvidia Corp. executive who reportedly had an affair with Chief Executive Officer Jensen Huang is on leave, according to a person familiar with the matter, and hasn’t been seen by employees in the office since news of their relationship broke.",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave",
+      "m": "12. 01. PM 09:29",
+      "ts": 1796160566000,
+      "stocks": [],
+      "fullText": ""
+    },
+    {
+      "s": "Bloomberg Tech",
+      "t": "Huang Says He Didn't Give Sensitive Info To Alleged Chinese Spy",
+      "d": "Bloomberg's Maggie Eastland said that the Congressional investigation into Jensen Huang and how Nvidia chips ended up in China is at the center of a break between Republican lawmakers and President Trump, who pushed for Huang to return as Nvidia CEO. Eastland said that questions remain for Commerce Secretary Howard Lutnick about any part the administration may have played in skirting export contro",
+      "u": "https://www.bloomberg.com/news/videos/2026-12-01/huang-says-his-affair-didn-t-hurt-us-security-video",
+      "m": "12. 01. PM 08:49",
+      "ts": 1796158154000,
+      "stocks": [],
+      "fullText": ""
     },
     {
       "s": "조선일보",
-      "t": "美 하원, 젠슨 황 조사서 정보위 배제… 민주당 “내년 더 강도 높게 조사”",
+      "t": "젠슨 황, 클린턴, 안희정… 오만이 부른 함정",
       "d": "",
-      "u": "https://www.chosun.com/international/international_general/2026/12/01/FJ6AIQ26SFCOLGERPMDP4FBXWI/",
-      "m": "11. 30. PM 10:01",
-      "ts": 1796076060000,
+      "u": "https://www.chosun.com/economy/economy_general/2026/12/02/SNDEFWDJ5JFLLJKPQRKWUYBEBQ/",
+      "m": "12. 01. PM 06:00",
+      "ts": 1796148000000,
+      "stocks": [],
+      "fullText": "박정웅 MGI컨설팅 대표 입력 2026.12.02. 03:00"
+    },
+    {
+      "s": "CNBC Tech",
+      "t": "Trump comments on Huang&#39;s congressional testimony: &#39;Let him get back to business&#39;",
+      "d": "President Trump characterized Jensen Huang&#39;s opening remarks to lawmakers as &#34;a big statement.&#34; He also said he expects Nvidia to produce even more advanced chips that will make the company&#39;s Blackwell chips &#34;obsolete fairly soon.&#34;",
+      "u": "https://www.nbcnews.com/video/trump-comments-on-nvidia-ceo-jensen-huang-s-congressional-testimony-274435141683",
+      "m": "12. 01. PM 05:11",
+      "ts": 1796145113000,
+      "stocks": [],
+      "fullText": "Meet the Press Jensen Huang pressed on national security concerns in closed-door testimony"
+    },
+    {
+      "s": "조선일보",
+      "t": "젠슨 황, 美 의회서 증언 거부 가능성… 트럼프 ‘행정특권’ 적용받나",
+      "d": "중국 스파이로 의심되는 여성과의 불륜 및 국가 안보 위협 의혹을 받는 젠슨 황 엔비디아 최고경영자(CEO)가 미국 의회 청문회에서 ‘행정특권(executive privilege)’을 내세워 일부 증언을 거부할 가능성이 제기됐다. 미 CNN 방송은 1일(현지시각) “일부 의원들은 황 CEO가 청문회 증언 과정에서 행정특권을 행사할 것으로 예상한다”고 보도했다",
+      "u": "https://www.chosun.com/international/international_general/2026/12/02/GU2WEMRTGY2DINTBMZRDAMBVMY/",
+      "m": "12. 01. PM 04:50",
+      "ts": 1796143800000,
+      "stocks": [],
+      "fullText": ""
+    },
+    {
+      "s": "한국경제",
+      "t": "'알리바바 자회사와 블랙웰 거래기록'…젠슨황, 청문회서 방어할 수 있나 [이상은의 워싱턴나우]",
+      "d": "",
+      "u": "https://www.hankyung.com/article/202612013046i",
+      "m": "12. 01. PM 03:35",
+      "ts": 1796139340000,
+      "stocks": [],
+      "fullText": "특파원 리포트 워싱턴나우 '알리바바 자회사와 블랙웰 거래기록'…젠슨황, 청문회서 방어할 수 있나 [이상은의 워싱턴나우] 입력 2026.12.02 00:35 수정 2026.12.02 06:21 기사 스크랩 기사 스크랩 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 댓글 댓글 기사 공유 공유 글자크기 조절 글자크기 프린트 프린트 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 이상은 기자 구독하기 --> 구글 검색 선호 출처로 추가 Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 로그인하고 더 다양한 뉴스 서비스를 이용해 보세요. 스크랩, 광고 없이 보기, 기자 구독, 좋아요, 댓글 기능을 이용할 수 있어요. 닫기 젠슨 황 엔비디아 CEO가 1일 하원 레이번 빌딩에서 열린 비공개 면담에 참석하러 입장하고 있다. /사진=AP 1일(현지시간) 싱가포르 데이터센터 업체 메가스피드와 관련된 반도체 수출통제 위반 혐의에 관해 증언하기 위해 미 의회를 찾은 젠슨 황 엔비디아 최고경영자(CEO)의 얼굴은 굳어 있었다. 간혹 미소를 띠는 듯한 장면도 있었지만 어깨가 무거워 보였고 태도도 경직되어 있었다. 트레이드마크였던 가죽재킷 대신 단정하게 짙은 남색 정장과 푸른색 계열 넥타이를 착용했다. 황 CEO는 이날 하원 레이번빌딩에서 진행된 비공개 면담에 앞서 준비해 온 발언을 했다. 다섯 쪽에 달하는 긴 발언문을 통해 그는 자신이 부적절한 관계를 가졌던 앨리스 황에 대해 \"중국 스파이라고 믿지 않았다\"고 말했다. 그는 엔비디아가 미국의 수출통제 규정과 국가 안보 관련 규정을 준수했다고 믿는다고 강조했다. 그는 \"엔비디아는 모든 관련 수출 통제 및 국가 안보 법규를 준수해 왔다. 엔비디아는 칩을 중국으로 유출하고 있거나 유출할 가능성이 있다고 판단되는 고객에게는 제한 품목인 칩을 판매한 적이 없다. 제가 아는 한, 메가스피드(Megaspeed)가 칩을 중국으로 유출한 사실은 없다\"고 했다. \"메가스피드, 반도체 중국으로 빼돌리지 않았다\" 주장 황 CEO는 또 \"나는 앨리스 황에게 엔비디아와 관련된 민감한 정보나 기밀 사항, 혹은 그 밖의 어떠한 정보도 제공한 적이 없다\"고 했다. \"앨리스 황과 교류하는 동안 그녀가 중국 정보기관의 자산이나 스파이일 것이라고는 생각하지 않았으며, 미국 정부로부터 그녀와 관련된 이른바 방첩 정보 브리핑(defensive intelligence briefing)을 받은 적도 전혀 없다\"고 그는 덧붙였다. 황 CEO는 \"우리는 미국의 국가 안보를 보호하고, 기술 리더십을 유지하며, 미국의 글로벌 영향력을 확대해야 한다\"고 밝혔다. 이 발언에서 그는 앨리스 황과의 불륜관계를 명시적으로 언급하지는 않았으나 자신의 가족과 사업에 피해를 준 여러 불륜관계들(affairs)이 있었다고 포괄적으로 인정하고 유감을 표시했다. 그는 \"나의 불륜 관계는 동료들과 제가 함께 피땀 흘려 일궈온 회사에 혼란을 초래했다\"면서 \"엔비디아의 모든 구성원에게 요구되는 기준에 미치지 못했다. 이러한 잘못에 대해 전적으로 책임을 지며, 깊이 사과드린다\"고 했다. 이날 면담에선 총 4명이 질문을 전담한다. 외교위원회의 위원장(매스트)과 간사(그레고리 믹스, 민주&middot;뉴욕), 중국 특별위원회 위원장(존 물르나르, 공화&middot;미시건)과 간사(로 카나, 민주&middot;캘리포니아)다. NBC에 따르면 브라이언 매스트 하원 외교위원회 위원장(공화&middot;플로리다)은 취재진에게 면담 과정에 약 7시간 가까이 걸릴 것으로 예상한다고 말했다. 그는 황 CEO가 일부 질문에 답하지 않는 행정특권(executive privilege)을 행사할 가능성이 있다고 언급했다. 7시간 비공개 면담 예고.. 황 행정특권 사용 가능성 이날 청문회에서 주로 다뤄질 쟁점은 크게 두 가지다. 첫째는 엔비디아 반도체가 앨리스 황의 메가스피드를 통해 실제로 수출통제 규제를 뚫고 중국 기업들에게 넘어갔느냐다. 황 CEO는 이를 부인했지만, 이날 오전 로이터통신은 단독기사를 통해 메가스피드가 133억달러 규모의 AI 반도체 계약을 엔비디아와 체결했으며, 중국 알리바바 자회사와 관련된 거래가 포함돼 있다고 보도했다. 해당 반도체는 대중 반도체 수출통제 상품이다. 로이터통신은 이런 내용이 기록된 내부 문서를 확인했다면서 다만 해당 문서가 이 컴퓨팅 파워를 최종적으로 누가 사용했는지, 또는 중국 기업들이 원격으로 접근했는지, 실제로 중국에 반입되었는지는 명확히 보여주지 않고 있다고 전했다. 하지만 중국 기술 기업 알리바바의 싱가포르 자회사인 에이펙스 엔터프라이즈 솔루션즈(Apex Enterprise Solutions)에 관한 내용은 상세히 적혀 있었다. 한 항목에는 615대의 컴퓨팅 시스템에 대한 21억2000만 달러 규모의 환불 가능한 보증금이 기록됐다. 다른 항목에는 엔비디아의 최고사양 반도체인 블랙웰을 탑재한 440대의 시스템에 대한 15억2000만 달러 규모의 주문 내역이 포함됐다. 이 두 건은 기존의 컴퓨팅 파워 공급 계약을 수정한 것으로, 고객사가 하드웨어를 직접 구매하는 대신 해외 데이터 센터에 설치된 첨단 칩을 사용할 수 있도록 하는 내용을 담았다고 로이터는 전했다. 결과적으로 대중 수출통제에 구멍이 뚫렸음을 보여준다. 미 상무부는 지난달 23일 첨단 컴퓨팅 장비가 승인되지 않은 사용자에게 유출될 가능성이 있다면서 에이펙스와 메가스피드를 블랙리스트에 올렸다. 엔비디아 스캔들이 터지고도 한참 지나 늑장 대응을 한 것이다. 로이터 \"알리바바 자회사, 엔비디아 블랙웰 거래 기록\" 두 번째 관전 포인트는 앨리스 황으로 대변되는 중국 정부의 입김이 황 CEO의 대중 전략과 나아가 트럼프 행정부의 반도체 수출 관련 정책에 영향을 미쳤는지다. 황 CEO는 미리 준비한 발언문에서 그가 중국의 스파이라고 생각하지 않았다는 종전의 입장을 반복했다. 황 CEO의 반도체 수출통제에 대한 인식은 시간에 따라 바뀐 부분이 있다. 바이든 정부에서 그는 주로 수출통제 준수에 관해 거론했지만, 트럼프 정부 출범 후 중국을 겨냥해 성능을 일부 제한한 H20이 수출통제 대상이 된 후에는 적극"
+    },
+    {
+      "s": "한국경제",
+      "t": "[포토] 美 하원 청문회 출석한 젠슨 황",
+      "d": "",
+      "u": "https://www.hankyung.com/article/2026120130531",
+      "m": "12. 01. PM 03:35",
+      "ts": 1796139328000,
+      "stocks": [],
+      "fullText": "국제 한경 PREMIUM9 AI를 넘어서는 성공투자 구독하기 AI 추천 뉴스 AI 추천 뉴스 팝업 닫기 [포토] 美 하원 청문회 출석한 젠슨 황 입력 2026.12.02 00:35 수정 2026.12.02 00:35 지면 A12 기사 스크랩 기사 스크랩 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 댓글 댓글 광고 없이 보기 광고 없이 보기 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 기사 공유 공유 글자크기 조절 글자크기 프린트 프린트 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 구글 검색 선호 출처로 추가 Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 젠슨 황 엔비디아 최고경영자(CEO)가 1일 미국 워싱턴DC 의회의사당에서 열린 하원 비공개 청문회에 출석하고 있다. 그는 이날 증언을 앞두고 공개한 첫머리발언에서 &ldquo;앨리스 황에게 민감한 정보를 제공한 적이 없다&rdquo;며 &ldquo;그가 중국 정보당국의 정보원이나 스파이라고 생각하지 않았다&rdquo;고 밝혔다. 젠슨 황은 3일 상원 재무위원회 공개 청문회에도 출석할 예정이다. AFP연합뉴스 좋아요 싫어요 후속기사 원해요 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. ⓒ 한경닷컴, 무단전재 및 재배포 금지 한국경제 구독신청 한경 프리미엄9 구독신청 ADVERTISEMENT 관련 뉴스 1 오천피 되찾았지만…\"AI 랠리 재개\" vs \"2~3일 더 지켜봐야\" 한국경제신문의 투자 전문 유료 플랫폼 한경 프리미엄9에 실린 기사입니다. 한경 프리미엄9(www.hankyung.com/premium9)을 구독하시면 더 많은 주식 투자 기사를 찾아볼 수 있습니다.... 2026.11.24 18:02 2 '한방' 먹은 공매도…하루새 16조원 날려 젠슨 황 최고경영자(CEO)의 전격 복귀를 계기로 엔비디아 주가가 급등하자 공매도 투자자가 하루 만에 16조원이 넘는 평가손실을 냈다. 글로벌 투자은행(IB)은 경영 공백으로 불거진 각종 불확실성과 우려가 상당 부분... 2026.11.24 18:01 3 반도체인사이트 한숨 돌린 K반도체…HBM 공급처 다변화할 듯 젠슨 황 엔비디아 최고경영자(CEO)가 사임한 지 11일 만에 전격 복귀하자 국내 반도체업계는 한숨을 돌렸다. 차세대 인공지능(AI) 가속기 로드맵 차질과 AI 반도체 공급망 불확실성이 단숨에 해소되면서다. 삼성전자... 2026.11.24 18:00 ADVERTISEMENT 많이 본 뉴스 1 \"반값 할인에 이성 잃었다\"…나이키 매장 '쑥대밭' 2026.11.29 21:01 2 \"1년에 36만원, 돈이 문제가 아냐\"…서산 발칵 뒤집힌 이유 2026.12.01 07:00 3 \"우리 아빠까지 이럴 줄은\"…30대 직장인 분통 터트린 이유 2026.12.01 06:00 4 돈 펑펑 쓰던 '사우디 왕세자' 이럴 줄은…'쇼크' 덮쳤다 2026.11.30 17:42 5 엔비디아 다음은 SK하이닉스?…월가서 나온 뜻밖의 전망 2026.11.30 18:05 ADVERTISEMENT 이 시각 관심정보 AD ADVERTISEMENT --> ADVERTISEMENT"
+    },
+    {
+      "s": "한국경제",
+      "t": "젠슨 황, 의회 출석…\"앨리스 황이 스파이라고 믿지 않았다\"",
+      "d": "",
+      "u": "https://www.hankyung.com/article/202612013041i",
+      "m": "12. 01. PM 02:22",
+      "ts": 1796134943000,
+      "stocks": [],
+      "fullText": "국제 한경 PREMIUM9 AI를 넘어서는 성공투자 구독하기 AI 추천 뉴스 AI 추천 뉴스 팝업 닫기 젠슨 황, 의회 출석…\"앨리스 황이 스파이라고 믿지 않았다\" 입력 2026.12.01 23:22 수정 2026.12.02 00:12 기사 스크랩 기사 스크랩 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 댓글 댓글 광고 없이 보기 광고 없이 보기 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 기사 공유 공유 글자크기 조절 글자크기 프린트 프린트 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 이상은 기자 구독하기 --> 구글 검색 선호 출처로 추가 Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 젠슨 황 CEO가 1일 미 하원 레이번빌딩에 들어서고 있다. /사진=AP 젠슨 황 엔비디아 최고경영자(CEO)가 1일 싱가포르의 데이터센터 업체 메가스피드와 관련된 반도체 수출통제 관련 조사를 위해 미 의회에 출석했다. 황 CEO는 이날 하원 레이번빌딩에서 진행된 비공개 면담에 앞서 준비해 온 발언을 했다. 다섯 쪽에 달하는 긴 발언문을 통해 그는 자신이 부적절한 관계를 가졌던 앨리스 황에 대해 \"중국 스파이라고 믿지 않았다\"고 말했다. 그는 엔비디아가 미국의 수출통제 규정과 국가 안보 관련 규정을 준수했다고 믿는다고 강조했다. 그는 \"엔비디아는 모든 관련 수출 통제 및 국가 안보 법규를 준수해 왔다. 엔비디아는 칩을 중국으로 유출하고 있거나 유출할 가능성이 있다고 판단되는 고객에게는 제한 품목인 칩을 판매한 적이 없다. 제가 아는 한, 메가스피드(Megaspeed)가 칩을 중국으로 유출한 사실은 없다\"고 했다. 황 CEO는 또 \"나는 앨리스 황에게 엔비디아와 관련된 민감한 정보나 기밀 사항, 혹은 그 밖의 어떠한 정보도 제공한 적이 없다\"고 했다. \"앨리스 황과 교류하는 동안 그녀가 중국 정보기관의 자산이나 스파이일 것이라고는 생각하지 않았으며, 미국 정부로부터 그녀와 관련된 이른바 방첩 정보 브리핑(defensive intelligence briefing)을 받은 적도 전혀 없다\"고 그는 덧붙였다. 이 성명서에서 그는 앨리스 황과의 불륜관계를 명시적으로 언급하지는 않았으나 자신의 가족과 사업에 피해를 준 여러 불륜관계들(affairs)이 있었다고 포괄적으로 인정하고 유감을 표시했다. 그는 \"나의 불륜 관계는 동료들과 제가 함께 피땀 흘려 일궈온 회사에 혼란을 초래했다\"면서 \"엔비디아의 모든 구성원에게 요구되는 기준에 미치지 못했다. 이러한 잘못에 대해 전적으로 책임을 지며, 깊이 사과드린다\"고 했다. 워싱턴=이상은 특파원 selee@hankyung.com 좋아요 싫어요 후속기사 원해요 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. ⓒ 한경닷컴, 무단전재 및 재배포 금지 한국경제 구독신청 한경 프리미엄9 구독신청 이상은 기자 공부하는 기자. 전투형 담다디. 2005년 입사, 22년차입니다. 주요분야: 국제, 금융, 경제, 산업 워싱턴 특파원(2024.8~현재) ADVERTISEMENT 관련 뉴스 1 젠슨 황, 美 의회 외교위·중국특위 비공개 면담 시작…메가스피드 스캔들 집중조사 젠슨 황 엔비디아 최고경영자(CEO)가 1일 워싱턴DC 하원 의원회관인 레이번 빌딩에서 하원 외교위원회와 중국특별위원회에 출석해 앨리스 황 메가스피드 임원과의 스캔들에 관한 면담을 진행한다. 외교위원회와 중국 특별위... 2026.12.01 23:06 2 [속보] 젠슨 황, 美 하원 비공개 면담 위해 의원회관 도착 젠슨 황 엔비디아 최고경영자(CEO)가 1일 워싱턴DC 하원 의원회관인 레이번 빌딩에 도착했다. 그는 오전 9시부터 하원 외교위원회와 중국특별위원회에 출석해 앨리스 황 메가스피드 임원과의 스캔들에 관한 면담을 진행할... 2026.12.01 22:53 3 글로벌 시장 브리핑 인텔 다음은 엔비디아?…트럼프 \"정부 지분 인수 검토\" 도널드 트럼프 미국 대통령이 미국 정부가 엔비디아의 지분 일부를 인수하는 가능성을 시사했다고 미국 정치 미디어 세마포가 보도했다. 이는 트럼프 정부가 엔비디아에 더 적극 개입할 가능성을 시사한다. 1일(현지시간) 블... 2026.12.01 20:38 ADVERTISEMENT 많이 본 뉴스 1 \"반값 할인에 이성 잃었다\"…나이키 매장 '쑥대밭' 2026.11.29 21:01 2 \"1년에 36만원, 돈이 문제가 아냐\"…서산 발칵 뒤집힌 이유 2026.12.01 07:00 3 \"우리 아빠까지 이럴 줄은\"…30대 직장인 분통 터트린 이유 2026.12.01 06:00 4 돈 펑펑 쓰던 '사우디 왕세자' 이럴 줄은…'쇼크' 덮쳤다 2026.11.30 17:42 5 엔비디아 다음은 SK하이닉스?…월가서 나온 뜻밖의 전망 2026.11.30 18:05 ADVERTISEMENT 이 시각 관심정보 AD ADVERTISEMENT --> ADVERTISEMENT"
+    },
+    {
+      "s": "한국경제",
+      "t": "젠슨 황, 美 의회 외교위·중국특위 비공개 면담 시작…메가스피드 스캔들 집중조사",
+      "d": "",
+      "u": "https://www.hankyung.com/article/202612013038i",
+      "m": "12. 01. PM 02:06",
+      "ts": 1796133980000,
+      "stocks": [],
+      "fullText": "국제 한경 PREMIUM9 AI를 넘어서는 성공투자 구독하기 AI 추천 뉴스 AI 추천 뉴스 팝업 닫기 LIVE 젠슨 황, 美 의회 외교위·중국특위 비공개 면담 시작…메가스피드 스캔들 집중조사 입력 2026.12.01 23:06 수정 2026.12.01 23:06 기사 스크랩 기사 스크랩 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 댓글 댓글 광고 없이 보기 광고 없이 보기 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 기사 공유 공유 글자크기 조절 글자크기 프린트 프린트 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 이상은 기자 구독하기 --> 구글 검색 선호 출처로 추가 Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 젠슨 황 엔비디아 최고경영자(CEO)가 1일 워싱턴DC 하원 의원회관인 레이번 빌딩에서 하원 외교위원회와 중국특별위원회에 출석해 앨리스 황 메가스피드 임원과의 스캔들에 관한 면담을 진행한다. 외교위원회와 중국 특별위원회 위원장 및 간사 4명은 황 CEO에게 엔비디아 반도체의 수출 통제 준수 여부에 대해 주로 질문할 예정이다. 워싱턴=이상은 특파원 selee@hankyung.com 좋아요 싫어요 후속기사 원해요 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. ⓒ 한경닷컴, 무단전재 및 재배포 금지 한국경제 구독신청 한경 프리미엄9 구독신청 이상은 기자 공부하는 기자. 전투형 담다디. 2005년 입사, 22년차입니다. 주요분야: 국제, 금융, 경제, 산업 워싱턴 특파원(2024.8~현재) ADVERTISEMENT 관련 뉴스 1 [속보] 젠슨 황, 美 하원 비공개 면담 위해 의원회관 도착 젠슨 황 엔비디아 최고경영자(CEO)가 1일 워싱턴DC 하원 의원회관인 레이번 빌딩에 도착했다. 그는 오전 9시부터 하원 외교위원회와 중국특별위원회에 출석해 앨리스 황 메가스피드 임원과의 스캔들에 관한 면담을 진행할... 2026.12.01 22:53 2 글로벌 시장 브리핑 인텔 다음은 엔비디아?…트럼프 \"정부 지분 인수 검토\" 도널드 트럼프 미국 대통령이 미국 정부가 엔비디아의 지분 일부를 인수하는 가능성을 시사했다고 미국 정치 미디어 세마포가 보도했다. 이는 트럼프 정부가 엔비디아에 더 적극 개입할 가능성을 시사한다. 1일(현지시간) 블... 2026.12.01 20:38 3 美中 정상 곧 만나는데 \"중국과 비즈니스 했다가…\" 경고한 까닭 [이상은의 워싱턴나우] 도널드 트럼프 미국 행정부가 자국 기업들에게 중국에서 비즈니스를 하는 것이 전보다 더 위험해졌다고 공개적으로 경고했다. 2주 후 열리는 주요 20개국(G20) 정상회의에서 미중 정상회담을 앞두고 ‘기선 제압’에 나섰... 2026.12.01 16:59 ADVERTISEMENT 많이 본 뉴스 1 \"반값 할인에 이성 잃었다\"…나이키 매장 '쑥대밭' 2026.11.29 21:01 2 \"1년에 36만원, 돈이 문제가 아냐\"…서산 발칵 뒤집힌 이유 2026.12.01 07:00 3 \"우리 아빠까지 이럴 줄은\"…30대 직장인 분통 터트린 이유 2026.12.01 06:00 4 돈 펑펑 쓰던 '사우디 왕세자' 이럴 줄은…'쇼크' 덮쳤다 2026.11.30 17:42 5 엔비디아 다음은 SK하이닉스?…월가서 나온 뜻밖의 전망 2026.11.30 18:05 ADVERTISEMENT 이 시각 관심정보 AD ADVERTISEMENT --> ADVERTISEMENT"
+    },
+    {
+      "s": "한국경제",
+      "t": "[속보] 젠슨 황, 美 하원 비공개 면담 위해 의원회관 도착",
+      "d": "",
+      "u": "https://www.hankyung.com/article/202612013030i",
+      "m": "12. 01. PM 01:53",
+      "ts": 1796133201000,
+      "stocks": [],
+      "fullText": "국제 한경 PREMIUM9 AI를 넘어서는 성공투자 구독하기 AI 추천 뉴스 AI 추천 뉴스 팝업 닫기 [속보] 젠슨 황, 美 하원 비공개 면담 위해 의원회관 도착 입력 2026.12.01 22:53 수정 2026.12.01 22:59 기사 스크랩 기사 스크랩 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 댓글 댓글 광고 없이 보기 광고 없이 보기 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 기사 공유 공유 글자크기 조절 글자크기 프린트 프린트 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 이상은 기자 구독하기 --> 구글 검색 선호 출처로 추가 Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 젠슨 황 엔비디아 CEO가 1일 하원 외교위원회와 중국특별위원회의 비공개 면담에 참석하기 위해 하원 의원회관인 레이번 빌딩에 들어서고 있다. /사진=AP 젠슨 황 엔비디아 최고경영자(CEO)가 1일 워싱턴DC 하원 의원회관인 레이번 빌딩에 도착했다. 그는 오전 9시부터 하원 외교위원회와 중국특별위원회에 출석해 앨리스 황 메가스피드 임원과의 스캔들에 관한 면담을 진행할 예정이다. 이날 질의는 외교위원회와 중국 특별위원회 위원장 및 간사 4명만 하기로 했다. 메가스피드를 경유한 반도체 밀수에 관한 집중 질의를 예고했던 정보위원회는 빠졌다. CNBC는 정보위가 따로 기밀 채널로 정보를 요청할 계획이라고 전했다. 주비공개 회의로 진행되는 이번 면담 내용은 모두 기록될 예정이다. 녹취록은 이르면 2일 공개될 수 있다. 비공개인 만큼 언론의 현장 취재도 제한된다. 다만 지정된 위치에 풀 카메라만 허용한다고 하원 외교위 등은 안내했다. 워싱턴=이상은 특파원 selee@hankyung.com 좋아요 싫어요 후속기사 원해요 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. ⓒ 한경닷컴, 무단전재 및 재배포 금지 한국경제 구독신청 한경 프리미엄9 구독신청 이상은 기자 공부하는 기자. 전투형 담다디. 2005년 입사, 22년차입니다. 주요분야: 국제, 금융, 경제, 산업 워싱턴 특파원(2024.8~현재) ADVERTISEMENT 관련 뉴스 1 글로벌 시장 브리핑 인텔 다음은 엔비디아?…트럼프 \"정부 지분 인수 검토\" 도널드 트럼프 미국 대통령이 미국 정부가 엔비디아의 지분 일부를 인수하는 가능성을 시사했다고 미국 정치 미디어 세마포가 보도했다. 이는 트럼프 정부가 엔비디아에 더 적극 개입할 가능성을 시사한다. 1일(현지시간) 블... 2026.12.01 20:38 2 美中 정상 곧 만나는데 \"중국과 비즈니스 했다가…\" 경고한 까닭 [이상은의 워싱턴나우] 도널드 트럼프 미국 행정부가 자국 기업들에게 중국에서 비즈니스를 하는 것이 전보다 더 위험해졌다고 공개적으로 경고했다. 2주 후 열리는 주요 20개국(G20) 정상회의에서 미중 정상회담을 앞두고 ‘기선 제압’에 나섰... 2026.12.01 16:59 3 반도체인사이트 낸드값 23개월 만에 하락 전환…11월 D램 값은 1.8% 상승 인공지능(AI) 수요 확대로 고공행진하던 낸드플래시 가격이 약 2년 만에 하락세로 돌아섰다. 높은 가격에 부담을 느낀 고객사들이 대체 제품을 선택한 영향이다. D램 가격도 역대 최고치를 경신했지만, 가격 상승 폭은 ... 2026.12.01 15:03 ADVERTISEMENT 많이 본 뉴스 1 \"반값 할인에 이성 잃었다\"…나이키 매장 '쑥대밭' 2026.11.29 21:01 2 \"1년에 36만원, 돈이 문제가 아냐\"…서산 발칵 뒤집힌 이유 2026.12.01 07:00 3 \"우리 아빠까지 이럴 줄은\"…30대 직장인 분통 터트린 이유 2026.12.01 06:00 4 돈 펑펑 쓰던 '사우디 왕세자' 이럴 줄은…'쇼크' 덮쳤다 2026.11.30 17:42 5 엔비디아 다음은 SK하이닉스?…월가서 나온 뜻밖의 전망 2026.11.30 18:05 ADVERTISEMENT 이 시각 관심정보 AD ADVERTISEMENT --> ADVERTISEMENT"
+    },
+    {
+      "s": "CNBC Tech",
+      "t": "Jensen Huang says he doesn’t believe he compromised national security",
+      "d": "Nvidia CEO Jensen Huang is answering questions from the House Foreign Affairs Committee and the China Select Committee in a closed-door, transcribed interview.",
+      "u": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061",
+      "m": "12. 01. AM 10:00",
+      "ts": 1796119242000,
+      "stocks": [],
+      "fullText": "Artificial intelligence Jensen Huang says he doesn’t believe he compromised national security The Nvidia CEO is answering questions from leaders of two congressional committees. Listen to this article with a free profile 00:00 00:00 Trump comments on Huang&#x27;s congressional testimony: &#x27;Let him get back to business&#x27; 03:49 Get more news Live on Share Add NBC News to Google Dec. 1, 2026, 5:00 AM EST / Updated Dec. 1, 2026, 2:41 PM EST By Steve Kopack , Rob Wile , Patrick Maguire , Scott Wong and Kyle Stewart Nvidia CEO Jensen Huang said in a prepared statement for leaders of the House Foreign Affairs Committee and the China Select Committee Tuesday that he does not believe he or the company compromised national security, according to his opening remarks for a closed-door, transcribed interview. “We must protect America’s national security, sustaining its technology leadership, and expanding U.S. global influence,” Huang said. Huang also directly addressed reporting about his relationship with Alice Huang, a woman suspected of being a Chinese spy by U.S. intelligence agencies. “I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang,” he said. “During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the U.S. government.” The CEO said he made “serious mistakes in my personal life. I was unfaithful to my wife.” Huang’s statement also addressed concerns that Nvidia’s high-end chips may have ended up in the wrong hands. “Nvidia has complied with all applicable export control and national security laws,” he said, adding that the company “has not sold restricted chips to any customer it believed was diverting or would divert chips to China.” Foreign Affairs Committee Chair Brian Mast, R-Fla., told reporters he expected the interview to last a full seven hours, and that he believed Huang would likely exert what Mast called “executive privilege” in order to decline to answer some questions. But a White House official told NBC News that it did not direct Huang to exercise privilege. Huang arrives on Capitol Hill. Alex Wroblewski / AFP via Getty Huang is being questioned by just four members of Congress, the top Republican and the top Democrat on each committee. Mast’s Democratic counterpart on Foreign Affairs is Rep. Gregory Meeks of New York. On the China Select Committee, Rep. Ro Khanna, Calif., is the top Democrat and Rep. John Moolenaar of Michigan is the top Republican. Huang arrived on Capitol Hill Tuesday morning in a Maybach luxury car and proceeded to a holding room without answering a handful of questions shouted to him. He was accompanied by two attorneys, Melinda Haag and Walter Brown, both partners at the firm Paul, Weiss. For Subscribers FOR SUBSCRIBERS Why Democratic senators chose to stick with Schumer, despite pressure to move on F"
+    },
+    {
+      "s": "조선일보",
+      "t": "젠슨 황은 돌아왔는데… ‘사내 불륜 의혹’ 엔비디아 부사장, 공개 석상서 증발",
+      "d": "젠슨 황 엔비디아 최고경영자(CEO)와 사내 혼외관계 의혹에 휩싸인 킴벌리 파웰 엔비디아 헬스케어 부문 부사장이 자사 핵심 연례 행사인 개발자 콘퍼런스(GTC)에서 자취를 감췄다. 지난달 12일 워싱턴에서 열린 밀컨연구소 헬스케어 정상회의에서 돌연 하차한 데 이어 또다시 공개 발표 일정에서 이름이 빠졌다. 감감무소식인 파웰 부사장과 달리 스캔들 여파로 물러",
+      "u": "https://www.chosun.com/international/international_general/2026/12/01/G5RWENDEMYZTKNZTGIYTEY3FHA/",
+      "m": "12. 01. AM 01:53",
+      "ts": 1796090034000,
       "stocks": [],
       "fullText": ""
     },
@@ -40,7 +150,7 @@
       "m": "11. 30. PM 04:14",
       "ts": 1796055267000,
       "stocks": [],
-      "fullText": "Artificial intelligence Nvidia imposes restrictions on foreign chip buyers as Anthropic CEO calls for export controls Major AI companies are reviewing their export policies in light of renewed national security concerns. Listen to this article with a free profile 00:00 00:00 Nvidia expands its programs to combat chip smuggling 03:11 Get more news Live on Share Add NBC News to Google Nov. 30, 2026, 11:14 AM EST By Rob Wile Nvidia announced a new set of controls Monday designed to limit foreign access to its advanced AI chips, as the company and its newly reinstated CEO face congressional inquiries about whether they sufficiently prioritized U.S. national security. In a statement Monday , the chip design giant said it will require customers to use a verification tool to ensure the identity and location of Nvidia products in order to comply with potential regulatory audits. The company will also implement new controls on remote access to data centers that use its chips, according to a statement. “We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology and sustain America’s ability to compete and lead,” Nvidia President and CEO Jensen Huang said. “Protecting U.S. national security and advancing U.S. technological leadership are core priorities for Nvidia.” The announcement came as the Commerce Department implements tighter regulations, including a requirement that approved overseas data center operators obtain a U.S. government license before allowing other countries to access advanced AI computing power. Nvidia shares were down about 0.5% in early trading Monday. Huang returned as CEO last week — following intervention by the Trump administration — just days after resigning in the wake of allegations he had conducted an extramarital affair with a woman accused of being a Chinese spy. Huang is scheduled to appear before congressional committees in Washington this week to answer questions about national security concerns over Chinese access to Nvidia’s most advanced chips. As U.S. regulators and newly elected congressional Democrats pledge to exercise more oversight over U.S. exports of advanced AI technology, major players across Silicon Valley are reviewing their export policies in light of broader national security concerns. At Anthropic, CEO Dario Amodei separately called on Washington to impose tighter controls on China’s ability to access advanced American AI technology. For Subscribers FOR SUBSCRIBERS Anthropic discovers theoretical risk to next generation of digital security, sources say FOR SUBSCRIBERS Should AR-15s be banned? Debate rages in a big week for the Supreme Court. FOR SUBSCRIBERS Supreme Court reopens the debate over whether states can ban AR-15s FOR SUBSCRIBERS Who could run for president in 2028 — and what they’ve said about it FOR SUBSCRIBERS GLP-1 patients who lost eyesight say weight loss came at a devastating cost FOR SUBSCRIBERS Iran reels fro"
+      "fullText": "Artificial intelligence Nvidia imposes restrictions on foreign chip buyers as Anthropic CEO calls for export controls Major AI companies are reviewing their export policies in light of renewed national security concerns. Listen to this article with a free profile 00:00 00:00 Nvidia expands its programs to combat chip smuggling 03:11 Get more news Live on Share Add NBC News to Google Nov. 30, 2026, 11:14 AM EST By Rob Wile Nvidia announced a new set of controls Monday designed to limit foreign access to its advanced AI chips, as the company and its newly reinstated CEO face congressional inquiries about whether they sufficiently prioritized U.S. national security. In a statement Monday , the chip design giant said it will require customers to use a verification tool to ensure the identity and location of Nvidia products in order to comply with potential regulatory audits. The company will also implement new controls on remote access to data centers that use its chips, according to a statement. “We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology and sustain America’s ability to compete and lead,” Nvidia President and CEO Jensen Huang said. “Protecting U.S. national security and advancing U.S. technological leadership are core priorities for Nvidia.” The announcement came as the Commerce Department implements tighter regulations, including a requirement that approved overseas data center operators obtain a U.S. government license before allowing other countries to access advanced AI computing power. Nvidia shares were down about 0.5% in early trading Monday. Huang returned as CEO last week — following intervention by the Trump administration — just days after resigning in the wake of allegations he had conducted an extramarital affair with a woman accused of being a Chinese spy. Huang is scheduled to appear before congressional committees in Washington this week to answer questions about national security concerns over Chinese access to Nvidia’s most advanced chips. As U.S. regulators and newly elected congressional Democrats pledge to exercise more oversight over U.S. exports of advanced AI technology, major players across Silicon Valley are reviewing their export policies in light of broader national security concerns. At Anthropic, CEO Dario Amodei separately called on Washington to impose tighter controls on China’s ability to access advanced American AI technology. For Subscribers FOR SUBSCRIBERS Why Democratic senators chose to stick with Schumer, despite pressure to move on FOR SUBSCRIBERS Inside the fight between MLB players and owners as a lockout looms FOR SUBSCRIBERS The Data Dive: Where local race results defied national midterm trends FOR SUBSCRIBERS Anthropic discovers theoretical risk to next generation of digital security, sources say FOR SUBSCRIBERS Should AR-15s be banned? Debate rages in a big week for the Supreme Court. FOR SUBSCRIBERS Supreme "
     },
     {
       "s": "CNBC Tech",
@@ -50,7 +160,7 @@
       "m": "11. 30. PM 04:04",
       "ts": 1796054665000,
       "stocks": [],
-      "fullText": "Nightly News Performers and marching bands scramble after Macy’s Thanksgiving Day Parade delay"
+      "fullText": "Meet the Press Jensen Huang pressed on national security concerns in closed-door testimony"
     },
     {
       "s": "CNBC Tech",
@@ -60,17 +170,7 @@
       "m": "11. 30. PM 12:22",
       "ts": 1796041322000,
       "stocks": [],
-      "fullText": "Walmart Cyber Monday Deals on TODAY — Up to 58% Off IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Cyber Monday 2026 Shop the Show Gifts We Love Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Womens Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life Nvidia’s Jensen Huang to Face Congress Over Alleged Spy Affair Nov. 30, 2026 02:03 Fiery Home Explosion Rattles Minnesota Neighborhood 00:22 What’s a Trinket Library? See the Tiny Treasures Bringing Big Joy 03:51 Cardinal Dolan Talks Book Chronicling Pilgrimage to the Holy Land 05:48 Tips for Shopping Safely and Avoiding Scams on Cyber Monday 04:17 Millions Travel Home After Thanksgiving Amid Severe Weather 03:04 Are E-Bikes Safe? What to Know About the Popular Holiday Gift 04:32 Sea Lion Waddles its Way to California Fire Station 00:35 EPA Reports No Rise in Lead After Iowa Detonation 00:27 Pregnant Inmate Captured After Escaping With Stolen Vehicle 00:30 Joe Levy Remembers Beach Boys Co-Founder Mike Love 02:29 Tributes Pour in for Beach Boys Founding Member Mike Love 02:16 Cyber Monday 2026 Arrives After Record Black Friday Sales 02:00 Now Playing Nvidia’s Jensen Huang to Face Congress Over Alleged Spy Affair 02:03 UP NEXT Earthquakes Rattle Alaska and Southern California 01:56 Is It Ok to Take Back What You Brought to a Party? 05:22 How Apiary Hood Honey is Creating Economic Growth in Cleveland 04:29 Marlo Thomas on What’s at the Heart of Thanks & Giving Mission 03:57 The Diana Award, Named for Princess Diana, to End After 27 Years 00:44 New Look at Upcoming Doc on Kate Middleton’s Cancer Journey"
-    },
-    {
-      "s": "CNBC Tech",
-      "t": "Rep. Ro Khanna says he’ll press Nvidia CEO on how China acquired AI chips during hearings",
-      "d": "Rep. Ro Khanna said he plans to question Nvidia CEO Jensen Huang regarding AI chips that were allegedly smuggled into China when he appears to testify before Senate and House committees this week following his firing and subsequent reinstatement to his post earlier this month.",
-      "u": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
-      "m": "11. 29. PM 03:50",
-      "ts": 1795967411000,
-      "stocks": [],
-      "fullText": "Artificial intelligence Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips The California Democrat said if China is smuggling the company’s chips, it could allow the country to catch up or beat the U.S. in what he called the “AI race.” Listen to this article with a free profile 00:00 00:00 Ro Khanna on what he plans to ask Nvidia’s Jensen Huang: Full interview 15:52 Get more news Live on Share Add NBC News to Google Nov. 29, 2026, 10:50 AM EST / Updated Nov. 29, 2026, 3:56 PM EST By Alexandra Marquez Rep. Ro Khanna, D-Calif., said Sunday that he plans to question Nvidia leader Jensen Huang on AI chips that were allegedly smuggled into China when the CEO appears before Senate and House committees this week. In an interview with NBC News’ “Meet the Press,” Khanna referenced the scandal that led to Huang’s ouster earlier this month before he was reinstated as CEO last week . “The affair has gotten — alleged affair — has gotten all the attention,” Khanna said, referring to Huang’s extramarital relationship with a suspected Chinese spy who worked at Megaspeed, a cloud-computing firm based in Singapore that allegedly helped China gain access to Nvidia’s chips. But the focus, Khanna said, should be on “China stealing our most advanced chips.” “If they’re stealing them, that allows them to win or catch up in the AI race,” Khanna said. “And that’s an issue whether you’re a Republican, independent or Democrat.” Huang was removed from his post as Nvidia’s chief earlier this month after his affair with Alice Huang, the suspected Chinese spy, became public. He told Nvidia employees in a memo that he was “unfaithful” to his wife and in a later post on X said that he had made “serious mistakes” in his personal life. He was reinstated to his post last week after President Donald Trump urged Nvidia’s board to bring Huang back. Trump on Sunday stood behind Huang once again, saying the CEO was necessary for the innovation of AI chips. “Jensen has new chips coming out that I don’t believe anybody else could even produce,” Trump said, adding that the U.S. should “protect” their development. “Without Jensen, I don’t think you’re coming out. You know, we’re 10 years ahead of anybody because of that chip, and now he has two more coming out, so you know he’s the greatest ever in that business, and we want to, we want to protect our geniuses,” Trump added. The House Foreign Affairs Committee will interview Huang on Dec. 1, and the Senate Banking Committee will receive testimony from Huang on Dec. 3. “The issue is not Jensen’s personal conduct. The issue is, Did China steal our most advanced chips?” Khanna said, adding later that he planned to press Huang on what he knew even though he said he has a good relationship with the tech CEO and has praised him in the past. The congressman said he planned to press Huang on how much he knew about the Chinese government’s involvement with Alice Huang’s husband, Kang Wei. “What did he know about Kang Wei"
+      "fullText": "Still Shopping? Cozy Cashmere, a Samsonite Weekender, More Expert-Picked Macy’s Gifts IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Cyber Monday 2026 Shop the Show Gifts We Love Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Womens Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life Nvidia’s Jensen Huang to Face Congress Over Alleged Spy Affair Nov. 30, 2026 02:03 UP NEXT Video: Thieves Ram SUV Into Chicago Restaurant and Steal ATM 00:26 Inside the Important Mission of Non-Profit No Kid Hungry 04:53 MLB Lockout Looms: Why the 2027 Season Might Strike Out 02:06 ‘Cake Boss’ Buddy Valastro Talks Salvation Army’s Holiday Drive 01:55 U2’s Bono Talks With TODAY Ahead of World Aids Day 05:44 See Princess Diana’s ‘Revenge Dress’ on TODAY Ahead of Auction 05:15 North Korea’s Kim Jong Un Arrives in China for First State Visit 01:33 Meet the Viral Couple Who ‘Adopted’ Their 87-Year-Old Neighbor 01:15 GLP-1s Linked to Lower Risk of Breast Cancer Recurrence: Report 02:50 Fewer Americans Plan to Fly During Holidays as Prices Skyrocket 02:54 Government Report Accuses CIA of JFK Assassination Cover-up 02:01 Federal Judge Pauses Planned Execution of Fort Hood Shooter 02:04 House Intel Committee Removed From Jensen Huang Hearing 02:12 Powerful Storms Prompt Evacuation Warnings in California 03:40 Fiery Home Explosion Rattles Minnesota Neighborhood 00:22 What’s a Trinket Library? See the Tiny Treasures Bringing Big Joy 03:51 Cardinal Dolan Talks Book Chronicling Pilgrimage to the Holy Land 05:48 Tips for Shopping Safely and Avoiding Scams on Cyber Monday 04:17 Mi"
     },
     {
       "s": "CNBC Tech",
@@ -80,7 +180,7 @@
       "m": "11. 29. PM 02:31",
       "ts": 1795962662000,
       "stocks": [],
-      "fullText": "Walmart Cyber Monday Deals on TODAY — Up to 58% Off IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Cyber Monday 2026 Shop the Show Gifts We Love Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Womens Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life Congress, Wall Street React to Jensen Huang’s Return to Nvidia Nov. 29, 2026 04:56 Ben Stiller Talks ‘Focker-in-Law,’ NY Knicks Doc, More 08:30 How One Woman is Tackling Loneliness One Step at a Time 03:07 Marcia Ann Gillespie, Trailblazing Magazine Editor, Dies at 82 02:10 College Couple’s Feud Caught on Camera With Viral Play-by-Play 04:09 TODAY Viewer Celebrates Birth of Daughter in Sunday Mug Shot 01:39 Now Playing Congress, Wall Street React to Jensen Huang’s Return to Nvidia 04:56 UP NEXT Kate Middleton Shares Rare Thoughts and Fears in &#x27;Heal&#x27; Doc 01:34 Will President Trump Work With The New Democratic Majority? 02:05 Severe Weather May Impact Thanksgiving Travel Plans for Millions 01:53 Mike Love, Beach Boys Frontman and Co-Founder, Dies at 85 02:00 Southern California Rattled by Dozens of Earthquake Aftershocks 01:16 Jennifer Garner Talks About Passion Project, Once Upon a Farm 08:17 Meet the Rocket Scientist Turned NFL Defensive Coach 03:18 Gebhard ‘Geb’ Galle, Sailor and WWII Hero, Dies at 105 02:06 Hotel Workers Compete in 36th Housekeeping Olympics in Vegas 04:00 TODAY Viewer Celebrates 98th Birthday in Sunday Mug Shot 01:44 Florida Residents Evacuate After Severe Storms and Flooding 02:33 Russia Strikes Ukraine’s Capital Days After Trump-Putin Meeting 01:21 What Did the United"
+      "fullText": "Still Shopping? Cozy Cashmere, a Samsonite Weekender, More Expert-Picked Macy’s Gifts IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Cyber Monday 2026 Shop the Show Gifts We Love Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Womens Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life Congress, Wall Street React to Jensen Huang’s Return to Nvidia Nov. 29, 2026 04:56 Ben Stiller Talks ‘Focker-in-Law,’ NY Knicks Doc, More 08:30 How One Woman is Tackling Loneliness One Step at a Time 03:07 Marcia Ann Gillespie, Trailblazing Magazine Editor, Dies at 82 02:10 College Couple’s Feud Caught on Camera With Viral Play-by-Play 04:09 TODAY Viewer Celebrates Birth of Daughter in Sunday Mug Shot 01:39 Now Playing Congress, Wall Street React to Jensen Huang’s Return to Nvidia 04:56 UP NEXT Kate Middleton Shares Rare Thoughts and Fears in &#x27;Heal&#x27; Doc 01:34 Will President Trump Work With The New Democratic Majority? 02:05 Severe Weather May Impact Thanksgiving Travel Plans for Millions 01:53 Mike Love, Beach Boys Frontman and Co-Founder, Dies at 85 02:00 Southern California Rattled by Dozens of Earthquake Aftershocks 01:16 Jennifer Garner Talks About Passion Project, Once Upon a Farm 08:17 Meet the Rocket Scientist Turned NFL Defensive Coach 03:18 Gebhard ‘Geb’ Galle, Sailor and WWII Hero, Dies at 105 02:06 Hotel Workers Compete in 36th Housekeeping Olympics in Vegas 04:00 TODAY Viewer Celebrates 98th Birthday in Sunday Mug Shot 01:44 Florida Residents Evacuate After Severe Storms and Flooding 02:33 Russia Strikes Ukraine’s Capital Days After Trump-Putin"
     },
     {
       "s": "CNBC Tech",
@@ -90,7 +190,7 @@
       "m": "11. 24. PM 05:17",
       "ts": 1795540628000,
       "stocks": [],
-      "fullText": "Nightly News Performers and marching bands scramble after Macy’s Thanksgiving Day Parade delay"
+      "fullText": "Meet the Press Jensen Huang pressed on national security concerns in closed-door testimony"
     },
     {
       "s": "CNBC Tech",
@@ -100,7 +200,7 @@
       "m": "11. 24. AM 12:19",
       "ts": 1795479597000,
       "stocks": [],
-      "fullText": "Nightly News Performers and marching bands scramble after Macy’s Thanksgiving Day Parade delay"
+      "fullText": "Meet the Press Jensen Huang pressed on national security concerns in closed-door testimony"
     },
     {
       "s": "CNBC Tech",
@@ -110,7 +210,7 @@
       "m": "11. 23. PM 11:39",
       "ts": 1795477169000,
       "stocks": [],
-      "fullText": "Nightly News Performers and marching bands scramble after Macy’s Thanksgiving Day Parade delay"
+      "fullText": "Meet the Press Jensen Huang pressed on national security concerns in closed-door testimony"
     },
     {
       "s": "CNBC Tech",
@@ -120,7 +220,7 @@
       "m": "11. 23. PM 04:25",
       "ts": 1795451148000,
       "stocks": [],
-      "fullText": "Nightly News Performers and marching bands scramble after Macy’s Thanksgiving Day Parade delay"
+      "fullText": "Meet the Press Jensen Huang pressed on national security concerns in closed-door testimony"
     },
     {
       "s": "CNBC Tech",
@@ -130,17 +230,17 @@
       "m": "11. 23. PM 03:44",
       "ts": 1795448698000,
       "stocks": [],
-      "fullText": "Nightly News Performers and marching bands scramble after Macy’s Thanksgiving Day Parade delay"
+      "fullText": "Meet the Press Jensen Huang pressed on national security concerns in closed-door testimony"
     },
     {
-      "s": "CNBC Tech",
-      "t": "Nvidia Board Reinstates Jensen Huang as CEO",
-      "d": "AI giant Nvidia has announced that Jensen Huang has been reinstated as president and CEO, just 11 days after he stepped down amid a series of scandals, including one where he held an extramarital relationship with an alleged Chinese spy.",
-      "u": "https://www.today.com/video/nvidia-board-reinstates-jensen-huang-as-ceo-274010693710",
-      "m": "11. 23. PM 02:35",
-      "ts": 1795444501000,
+      "s": "Nikkei Asia",
+      "t": "Nvidia's Jensen Huang denies knowing of Alice Huang's alleged China links",
+      "d": "",
+      "u": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-jensen-huang-denies-knowing-of-alice-huang-s-alleged-china-links",
+      "m": "",
+      "ts": 0,
       "stocks": [],
-      "fullText": "Walmart Cyber Monday Deals on TODAY — Up to 58% Off IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Cyber Monday 2026 Shop the Show Gifts We Love Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Womens Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life Nvidia Board Reinstates Jensen Huang as CEO Nov. 23, 2026 02:06 UP NEXT Fiery Home Explosion Rattles Minnesota Neighborhood 00:22 What’s a Trinket Library? See the Tiny Treasures Bringing Big Joy 03:51 Cardinal Dolan Talks Book Chronicling Pilgrimage to the Holy Land 05:48 Tips for Shopping Safely and Avoiding Scams on Cyber Monday 04:17 Millions Travel Home After Thanksgiving Amid Severe Weather 03:04 Are E-Bikes Safe? What to Know About the Popular Holiday Gift 04:32 Sea Lion Waddles its Way to California Fire Station 00:35 EPA Reports No Rise in Lead After Iowa Detonation 00:27 Pregnant Inmate Captured After Escaping With Stolen Vehicle 00:30 Joe Levy Remembers Beach Boys Co-Founder Mike Love 02:29 Tributes Pour in for Beach Boys Founding Member Mike Love 02:16 Cyber Monday 2026 Arrives After Record Black Friday Sales 02:00 Nvidia’s Jensen Huang to Face Congress Over Alleged Spy Affair 02:03 Earthquakes Rattle Alaska and Southern California 01:56 Is It Ok to Take Back What You Brought to a Party? 05:22 How Apiary Hood Honey is Creating Economic Growth in Cleveland 04:29 Marlo Thomas on What’s at the Heart of Thanks & Giving Mission 03:57 The Diana Award, Named for Princess Diana, to End After 27 Years 00:44 New Look at Upcoming Doc on Kate Middleton’s Cancer Journey 02:19 Nvidia Reportedly Stops "
+      "fullText": "Semiconductors Nvidia&#x27;s Jensen Huang denies knowing of Alice Huang&#x27;s alleged China links CEO defends US AI chipmaker&#x27;s export-control compliance ahead of House questioning"
     },
     {
       "s": "Nikkei Asia",
@@ -161,16 +261,6 @@
       "ts": 0,
       "stocks": [],
       "fullText": "Semiconductors Nvidia chief faces Congress over Alice Huang and China chip flows Alleged Chinese spy weaved complex business web before meeting Jensen Huang"
-    },
-    {
-      "s": "Nikkei Asia",
-      "t": "Jensen Huang's China testimony, Duterte trial, Bangkok motor show",
-      "d": "",
-      "u": "https://asia.nikkei.com/spotlight/your-week-in-asia/jensen-huang-s-china-testimony-duterte-trial-bangkok-motor-show",
-      "m": "",
-      "ts": 0,
-      "stocks": [],
-      "fullText": "Your Week in Asia Jensen Huang&#x27;s China testimony, Duterte trial, Bangkok motor show Your weekly lineup of Asia&#x27;s biggest business and political events"
     }
   ]
 }
