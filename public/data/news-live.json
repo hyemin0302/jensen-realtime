@@ -1,31 +1,61 @@
 {
-  "updatedAt": "2026-12-07T04:28:17.250Z",
-  "count": 17,
+  "updatedAt": "2026-12-07T15:58:42.991Z",
+  "count": 19,
   "items": [
     {
-      "s": "동아일보",
-      "t": "美공화당서도 “러트닉 경질해야”…젠슨 황 청문회 후폭풍",
-      "d": "중국 스파이 의심 여성과의 불륜 및 대중(對中) 반도체 유출 의혹을 둘러싼 젠슨 황 엔비디아 최고경영자(CEO) 의회 청문회 후폭풍이 도널드 트럼프 미국 대통령의 정치적 위기로 확산되고 있다. 집권 공화당 의원들까지 하워드 러트닉 상무장관의 경질을 공개적으로 요구하고 나선 것이다. 뉴욕타임스(NYT)는 트럼프 대통령이 엔비디아 사태의 정치적 파장을 오판했다며 중간선거 참패 이후 달라진 권력 지형 속에서 영향력의 한계가 드러나고 있다고 지적했다.6일(현지 시간) 공화당 소속 존 케네디 상원의원(루이지애나)은 CNN 인터뷰에서 “러트닉 장관은 해명해야 할 것이 있다”며 “충분히 해명하지 못한다면 의회는 러트닉의 수출 통제 권한을 박탈해 스콧 베선트 재무장관이나 마코 루비오 국무장관에게 넘겨야 할 수도 있다”고 ",
-      "u": "https://www.donga.com/news/Inter/article/all/20261207/135154178/1",
-      "m": "12. 07. AM 03:19",
-      "ts": 1796613540000,
+      "s": "Bloomberg Tech",
+      "t": "Very Possible Nvidia CEO Huang Gets Fired Again, Says Seaport's Goldberg",
+      "d": "Jay Goldberg, Seaport Securities senior analyst, says it's very possible that Nvidia CEO Jensen Huang gets fired again after being reinstated. He speaks about Nvidia's decision to delay release of a SEC report and the tech giant's future.  (Source: Bloomberg)",
+      "u": "https://www.bloomberg.com/news/videos/2026-12-07/very-possible-nvidia-s-huang-gets-fired-goldberg-says-video",
+      "m": "12. 07. PM 03:25",
+      "ts": 1796657158000,
       "stocks": [],
-      "fullText": "곽도영 기자 구독"
+      "fullText": ""
+    },
+    {
+      "s": "동아일보",
+      "t": "스파이 대 스파이[임용한의 전쟁사]〈445〉",
+      "d": "젠슨 황 엔비디아 최고경영자(CEO)의 불륜 스캔들로 세계가 뜨겁다. 미인계를 이용한 중국의 스파이 사건이라는 의혹을 받지만 아직 진상은 밝혀지지 않았다. 첩보전의 세계는 속고 속이는 승부다. 적의 정보 하나를 알아내는 것보다 정보 10개를 주고 하나를 속이는 것이 더 중요할 수도 있다. 이번 사건에서도 20여 년 뒤 예상치 못한 충격적인 진실이 공개될지 모를 일이다.  첩보전의 역사는 전쟁의 역사와 거의 맞먹는다. 손자병법에도 스파이 활용법을 담은 ‘용간편(用間篇)’이 있다. 손자는 스파이의 종류를 5가지로 정리했다. 고정간첩인 향간, 적의 관리를 매수하는 내간, 거짓 첩보를 전달하는 사간, 이중간첩인 반간, 적진에 들어가 특수임무를 하고 빠져나오는 현대 특수부대 격인 생간이 있다. 스파이의 용도는 적의 ",
+      "u": "https://www.donga.com/news/Opinion/article/all/20261207/135159024/2",
+      "m": "12. 07. PM 02:00",
+      "ts": 1796652000000,
+      "stocks": [],
+      "fullText": "공유하기 공유하기 SNS 퍼가기 카카오톡으로 공유하기 페이스북으로 공유하기 트위터로 공유하기 URL 복사 창 닫기"
     },
     {
       "s": "Bloomberg Tech",
-      "t": "DOJ Says No Evidence Huang, Nvidia Committed Crime",
-      "d": "The Department of Justice has no evidence that Nvidia Corp. or its chief executive, Jensen Huang, committed any crimes, Attorney General Todd Blanche said on ABC’s This Week. Bloomberg's Kevin Whitelaw says bipartisan concerns over the actions of Jensen Huang remain. (Source: Bloomberg)",
-      "u": "https://www.bloomberg.com/news/videos/2026-12-07/doj-says-no-evidence-huang-nvidia-committed-crime-video",
-      "m": "12. 07. AM 12:53",
-      "ts": 1796604795000,
+      "t": "Stocks Waver as Huang Faces More Hearings; EU to Launch Tariff Measures",
+      "d": "US equity futures waver as extended trading hours begin and Nvidia CEO Jensen Huang prepares for more questions on Capitol Hill, this week by the House Intelligence Committee. Cybersecurity and quantum-computing stocks rise after Anthropic and OpenAI said that they will speed up encryption efforts by the end of the first half of 2027. The EU will propose trade measures to reduce reliance on some g",
+      "u": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-brief-12-07-2026-video",
+      "m": "12. 07. PM 01:04",
+      "ts": 1796648697000,
+      "stocks": [],
+      "fullText": ""
+    },
+    {
+      "s": "CNBC Tech",
+      "t": "What the Transcript From Jensen Huang’s Testimony Reveals",
+      "d": "Embattled Nvidia CEO Jensen Huang is set to give additional testimony in Washington and there are new concerns being raised over the alleged Chinese spy he had an affair with. A newly published transcript from his closed-door session, as well as new details from the tech company itself, have both sides on Capitol Hill concerned over China’s access to American technology. NBC’s Brian Cheung reports",
+      "u": "https://www.today.com/video/new-details-on-jensen-huang-s-private-testimony-with-congress-274764869686",
+      "m": "12. 07. PM 12:30",
+      "ts": 1796646619000,
+      "stocks": [],
+      "fullText": "New Holiday Boxes Just Dropped — Get One for Up to 77% Off IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Shop the Show Gifts We Love Deals and Sales Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Womens Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life What the Transcript From Jensen Huang’s Testimony Reveals Dec. 7, 2026 02:27 Holiday Shipping Tips: Important Deadlines, Delivery Prices, More 04:29 5 Travel Destinations Perfect for a Last-Minute Holiday Getaway 04:05 Luigi Mangione Says He is ‘Truly Sorry’ for Insurance CEO Murder 02:09 US F-16 Downed by ‘Incorrect Targeting’ Near Strait of Hormuz 00:34 2026 Kennedy Center Honors to Take Place at Different Venue 02:13 Now Playing What the Transcript From Jensen Huang’s Testimony Reveals 02:27 UP NEXT Israel’s Gadi Eisenkot Moves to Oust Benjamin Netanyahu 01:11 Sen. Chuck Schumer to Retire in 2028 After Nearly 50 Years 02:20 Tornadoes Tear Through South Leaving Dozens of People Injured 03:21 Meet the Marine-Turned-Pastry Chef With a Booming Pie Shop 05:58 TODAY Shines Light on Merriest Main Street in Kennebunkport 03:04 TODAY Exclusive: See the Most-Liked TikTok of 2026 00:40 Ex-NASA Contractor Steals Wheel From Lunar Rover to Sell Online 00:52 Tourist Attacked by Crocodile Near Beach-Front Resort in Mexico 02:16 Judge Pauses Washington State Ban on Transgender Sports 00:31 Some of the Holiday Season’s Hottest Gifts? Nostalgic Tech! 02:53 Troy Aikman to Leave ESPN After 2026 NFL Season 03:29 California Rocked By Second Earthquake in a Week 00:34 Fort Hood Shooting Survivors Prepare for Gunman"
+    },
+    {
+      "s": "Bloomberg Tech",
+      "t": "Nvidia’s Huang to Face More Lawmaker Questions as Crisis Deepens",
+      "d": "Nvidia Chief Executive Officer Jensen Huang will head back to Washington this week for more questions on his role in the crisis engulfing his company, appearing in a classified session with the House Intelligence Committee Thursday. Nvidia also faces a Wednesday deadline to file a delayed quarterly financial statement. Michael Shepard reports on Bloomberg Television. (Source: Bloomberg)",
+      "u": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-huang-to-face-more-questions-as-crisis-deepens-video",
+      "m": "12. 07. AM 11:49",
+      "ts": 1796644147000,
       "stocks": [],
       "fullText": ""
     },
     {
       "s": "Bloomberg Tech",
-      "t": "Nvidia’s Huang to Confront More Questions as Scandal Deepens",
-      "d": "Nvidia Corp. Chief Executive Officer Jensen Huang has tried to contain the crisis engulfing his company since returning to the helm two weeks ago. Instead, it has only deepened.",
+      "t": "Nvidia’s Huang to Confront More Questions as Crisis Worsens",
+      "d": "Nvidia Corp. Chief Executive Officer Jensen Huang has tried to contain the crisis engulfing his company since returning to the helm two weeks ago. Instead, it has only worsened.",
       "u": "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
       "m": "12. 06. PM 11:52",
       "ts": 1796601149000,
@@ -50,7 +80,7 @@
       "m": "12. 06. PM 02:38",
       "ts": 1796567891000,
       "stocks": [],
-      "fullText": "Stumped on Gifts? Unique Expert-Picked Ideas for Everyone on Your List IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Shop the Show Gifts We Love Deals and Sales Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Womens Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life AI Battle Between US and China at Center of Huang Scandal Dec. 6, 2026 05:08 Jamie Lee Curtis Reflects on 50-Year Acting Career, Oscar Win 07:26 Guggenheim Security Guards Offer Protection and Art Education 03:18 Dan Carney, Co-Founder of Pizza Hut, Dies at 95 02:01 Dad Scans Baby at Walmart Checkout 03:52 Para Swimmer Wins Gold Medals in Sunday Mug Shot 01:58 Now Playing AI Battle Between US and China at Center of Huang Scandal 05:08 UP NEXT Luigi Mangione Attorneys Push for 25-Year Sentence 01:46 Republicans Distance From Trump in Fiery Huang Senate Hearing 02:38 Sen. Chuck Schumer Says He Won’t Run for 2028 Reelection 00:27 Israel’s Eisenkot Races to Form Government as Deadline Looms 02:04 Fort Hood Mass Shooter Executed by U.S. Military Firing Squad 02:17 Ben Stiller Talks ‘Focker-in-Law,’ NY Knicks Doc, More 08:30 How One Woman is Tackling Loneliness One Step at a Time 03:07 Marcia Ann Gillespie, Trailblazing Magazine Editor, Dies at 82 02:10 TODAY Viewer Celebrates Birth of Daughter in Sunday Mug Shot 01:39 Congress, Wall Street React to Jensen Huang’s Return to Nvidia 04:56 Kate Middleton Shares Rare Thoughts and Fears in &#x27;Heal&#x27; Doc 01:34 Will President Trump Work With The New Democratic Majority? 02:05 Severe Weather May Impact Thanksgiving Travel Plans for Million"
+      "fullText": "New Holiday Boxes Just Dropped — Get One for Up to 77% Off IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Shop the Show Gifts We Love Deals and Sales Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Womens Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life AI Battle Between US and China at Center of Huang Scandal Dec. 6, 2026 05:08 Jamie Lee Curtis Reflects on 50-Year Acting Career, Oscar Win 07:26 Guggenheim Security Guards Offer Protection and Art Education 03:18 Dan Carney, Co-Founder of Pizza Hut, Dies at 95 02:01 Dad Scans Baby at Walmart Checkout 03:52 Para Swimmer Wins Gold Medals in Sunday Mug Shot 01:58 Now Playing AI Battle Between US and China at Center of Huang Scandal 05:08 UP NEXT Luigi Mangione Attorneys Push for 25-Year Sentence 01:46 Republicans Distance From Trump in Fiery Huang Senate Hearing 02:38 Sen. Chuck Schumer Says He Won’t Run for 2028 Reelection 00:27 Israel’s Eisenkot Races to Form Government as Deadline Looms 02:04 Fort Hood Mass Shooter Executed by U.S. Military Firing Squad 02:17 Ben Stiller Talks ‘Focker-in-Law,’ NY Knicks Doc, More 08:30 How One Woman is Tackling Loneliness One Step at a Time 03:07 Marcia Ann Gillespie, Trailblazing Magazine Editor, Dies at 82 02:10 TODAY Viewer Celebrates Birth of Daughter in Sunday Mug Shot 01:39 Congress, Wall Street React to Jensen Huang’s Return to Nvidia 04:56 Kate Middleton Shares Rare Thoughts and Fears in &#x27;Heal&#x27; Doc 01:34 Will President Trump Work With The New Democratic Majority? 02:05 Severe Weather May Impact Thanksgiving Travel Plans for Millions 01:53 Sout"
     },
     {
       "s": "CNBC Tech",
@@ -60,7 +90,7 @@
       "m": "12. 06. PM 02:30",
       "ts": 1796567458000,
       "stocks": [],
-      "fullText": "Stumped on Gifts? Unique Expert-Picked Ideas for Everyone on Your List IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Shop the Show Gifts We Love Deals and Sales Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Womens Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life Republicans Distance From Trump in Fiery Huang Senate Hearing Dec. 6, 2026 02:38 Jamie Lee Curtis Reflects on 50-Year Acting Career, Oscar Win 07:26 Guggenheim Security Guards Offer Protection and Art Education 03:18 Dan Carney, Co-Founder of Pizza Hut, Dies at 95 02:01 Dad Scans Baby at Walmart Checkout 03:52 Para Swimmer Wins Gold Medals in Sunday Mug Shot 01:58 AI Battle Between US and China at Center of Huang Scandal 05:08 Luigi Mangione Attorneys Push for 25-Year Sentence 01:46 Now Playing Republicans Distance From Trump in Fiery Huang Senate Hearing 02:38 UP NEXT Sen. Chuck Schumer Says He Won’t Run for 2028 Reelection 00:27 Israel’s Eisenkot Races to Form Government as Deadline Looms 02:04 Fort Hood Mass Shooter Executed by U.S. Military Firing Squad 02:17 Ben Stiller Talks ‘Focker-in-Law,’ NY Knicks Doc, More 08:30 How One Woman is Tackling Loneliness One Step at a Time 03:07 Marcia Ann Gillespie, Trailblazing Magazine Editor, Dies at 82 02:10 TODAY Viewer Celebrates Birth of Daughter in Sunday Mug Shot 01:39 Congress, Wall Street React to Jensen Huang’s Return to Nvidia 04:56 Kate Middleton Shares Rare Thoughts and Fears in &#x27;Heal&#x27; Doc 01:34 Will President Trump Work With The New Democratic Majority? 02:05 Severe Weather May Impact Thanksgiving Travel Plans for Mil"
+      "fullText": "New Holiday Boxes Just Dropped — Get One for Up to 77% Off IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Shop the Show Gifts We Love Deals and Sales Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Womens Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life Republicans Distance From Trump in Fiery Huang Senate Hearing Dec. 6, 2026 02:38 Jamie Lee Curtis Reflects on 50-Year Acting Career, Oscar Win 07:26 Guggenheim Security Guards Offer Protection and Art Education 03:18 Dan Carney, Co-Founder of Pizza Hut, Dies at 95 02:01 Dad Scans Baby at Walmart Checkout 03:52 Para Swimmer Wins Gold Medals in Sunday Mug Shot 01:58 AI Battle Between US and China at Center of Huang Scandal 05:08 Luigi Mangione Attorneys Push for 25-Year Sentence 01:46 Now Playing Republicans Distance From Trump in Fiery Huang Senate Hearing 02:38 UP NEXT Sen. Chuck Schumer Says He Won’t Run for 2028 Reelection 00:27 Israel’s Eisenkot Races to Form Government as Deadline Looms 02:04 Fort Hood Mass Shooter Executed by U.S. Military Firing Squad 02:17 Ben Stiller Talks ‘Focker-in-Law,’ NY Knicks Doc, More 08:30 How One Woman is Tackling Loneliness One Step at a Time 03:07 Marcia Ann Gillespie, Trailblazing Magazine Editor, Dies at 82 02:10 TODAY Viewer Celebrates Birth of Daughter in Sunday Mug Shot 01:39 Congress, Wall Street React to Jensen Huang’s Return to Nvidia 04:56 Kate Middleton Shares Rare Thoughts and Fears in &#x27;Heal&#x27; Doc 01:34 Will President Trump Work With The New Democratic Majority? 02:05 Severe Weather May Impact Thanksgiving Travel Plans for Millions 01:53 "
     },
     {
       "s": "CNBC Tech",
@@ -70,17 +100,17 @@
       "m": "12. 05. AM 12:43",
       "ts": 1796431415000,
       "stocks": [],
-      "fullText": "Powerful storm and tornadoes hit southern U.S. states"
+      "fullText": "Notre Dame unveils six new stained glass windows"
     },
     {
       "s": "CNBC Tech",
-      "t": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
-      "d": "The House Foreign Affairs Committee on Friday released the transcript of Nvidia CEO Jensen Huang’s closed-door testimony.",
-      "u": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
-      "m": "12. 05. AM 12:01",
-      "ts": 1796428887000,
+      "t": "Jensen Huang lost his security clearance and is ‘unlikely’ to get it back, Trump official says",
+      "d": "Energy Secretary Chris Wright said “no one’s made a request” to reinstate the NVIDIA CEO’s clearance, which gave him access to national security projects.",
+      "u": "https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905",
+      "m": "12. 04. PM 11:12",
+      "ts": 1796425964000,
       "stocks": [],
-      "fullText": "Artificial intelligence Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony House members on Friday released a 253-page transcript of the Nvidia CEO’s closed-door testimony earlier this week. Listen to this article with a free profile 00:00 00:00 New revelations from Jensen Huang’s closed-door testimony 01:28 Get more news Live on Share Add NBC News to Google Dec. 4, 2026, 7:01 PM EST / Updated Dec. 4, 2026, 8:05 PM EST By Steve Kopack The House Foreign Affairs Committee on Friday released the transcript of Nvidia CEO Jensen Huang’s closed-door testimony. Huang, who spoke on Tuesday behind closed doors with leaders of the foreign affairs panel and the House Select Committee on China, gave testimony that lawmakers said was “not satisfactory” about the national security issues that have enveloped the company. The disclosure of the 253-page transcript comes after lawmakers already shared major details about the interview. Huang also testified in public on Capitol Hill for hours on Thursday. In the closed-door interview, Huang admitted to leaving his devices alone in the presence of Alice Huang, the woman who U.S. intelligence agencies believe was a Chinese intelligence asset. Since Huang shared that detail with lawmakers, it emerged that he held a security clearance at the time. Earlier on Friday, Energy Secretary Chris Wright told NBC News that Huang no longer holds that clearance , which was terminated when he resigned from Nvidia in early November . Wright said neither Nvidia nor Huang has requested the issuance of a new security clearance. “That’s just not on the front burner, and certainly not necessary,” he said. New details released Friday include that Huang said “I do not recall” or “I don’t know” 122 times during his testimony, according to a news release from the foreign affairs committee. Huang also “denies under oath that he has not had any other extramarital affairs from 2023 to present,” they said. Read the full transcript: Chip smuggling allegations The transcript shows that the CEO declined to repeat previous denials that chips from his company were smuggled into China. As with his public testimony, the committee said that Huang “claims to lack basic knowledge of Megaspeed,” the firm at which Alice Huang, the alleged Chinese intelligence asset, worked. Asked by the lawmakers if Nvidia was “helping China train AI models” on its highest-end Blackwell chips, Huang said he did not know. Huang gave several nonanswers, including “not that I recall,” in response to questions about his awareness of Chinese military intelligence agencies and their interest in his company’s technology or the FBI’s outpost to combat Chinese espionage in Silicon Valley. “Did your legal team ever give you any information that there might be Chinese spies involved in Silicon Valley?” Huang was asked by Rep. John Moolenaar, R-Mich. The executive responded that he did not recall such a warning. Huang also conceded in an"
+      "fullText": "National Security Jensen Huang lost his security clearance and is ‘unlikely’ to get it back, Trump official says Energy Secretary Chris Wright said “no one’s made a request” to reinstate Huang’s clearance, which previously gave him access to national security projects. Listen to this article with a free profile 00:00 00:00 Energy Sec. Wright says Jensen Huang lost his security clearance, ‘unlikely’ to get it back 10:42 Get more news Live on Share Add NBC News to Google Dec. 4, 2026, 6:12 PM EST By Kyla Guilfoil Energy Secretary Chris Wright said Friday there are “no plans” to reinstate embattled Nvidia CEO Jensen Huang ’s security clearance to government labs that include sensitive nuclear information. “It was revoked when he left Nvidia,” Wright said in an interview with NBC News’ “Meet the Press NOW.” “You know, it’s not necessarily a security clearance for Jensen as a human. It’s for Jensen as the leader of Nvidia.” Huang resigned from Nvidia in mid-November. He was reinstated later that month after President Donald Trump’s urging. Asked whether Huang was granted clearance again after being reinstated as CEO, Wright said, “No one’s made a request for a clearance back at all.” “There’s many other people from Nvidia and from other high-tech providers that work with us to build our supercomputer systems and design those systems to be tailored for our applications,” he said. “So no plans for a reinstated clearance for Jensen.” Chris Wright in the Oval Office of the White House on July 14. Graeme Sloan / Bloomberg via Getty Wright did not rule out granting Huang clearance at some point, nor would he assert that Huang should no longer have access after acknowledging in his congressional testimony this week that chips were smuggled to China under his leadership. “Well, I don’t think we know all the facts yet, but I think that’s quite unlikely,” Wright said regarding a new security clearance for Huang. Nvidia CEO Jensen Huang testifies during a Senate Banking, Housing and Urban Affairs Committee hearing on Dec. 3. Anna Moneymaker / Getty Wright said that Huang received clearance because Nvidia was building “incredibly important computing systems that we use not just for science at our national labs, but also for national security projects.” “But these are not blanket entrances to all the secrets of our labs and of our defense programs,” he added. “They are need-to-know information to help design computer systems that’ll best aid our efforts.” Pressed by members of Congress, Huang said this week that he did not mention contact with Alice Huang, a woman with whom he had an affair and who is accused of spying for China, in his security clearance form. For Subscribers FOR SUBSCRIBERS Americans’ confidence in the military drops amid Iran war, survey finds FOR SUBSCRIBERS Here’s the person who solicited $25M from Nvidia for the White House ballroom FOR SUBSCRIBERS Inside Poland’s push to bolster NATO’s eastern flank against Russia FOR SUBSCRIBERS Google emp"
     },
     {
       "s": "CNBC Tech",
@@ -90,7 +120,7 @@
       "m": "12. 04. PM 10:38",
       "ts": 1796423923000,
       "stocks": [],
-      "fullText": "Powerful storm and tornadoes hit southern U.S. states"
+      "fullText": "Notre Dame unveils six new stained glass windows"
     },
     {
       "s": "CNBC Tech",
@@ -110,7 +140,7 @@
       "m": "12. 03. PM 11:44",
       "ts": 1796341486000,
       "stocks": [],
-      "fullText": "Powerful storm and tornadoes hit southern U.S. states"
+      "fullText": "Notre Dame unveils six new stained glass windows"
     },
     {
       "s": "CNBC Tech",
@@ -120,7 +150,7 @@
       "m": "12. 03. PM 12:25",
       "ts": 1796300722000,
       "stocks": [],
-      "fullText": "Stumped on Gifts? Unique Expert-Picked Ideas for Everyone on Your List IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Shop the Show Gifts We Love Deals and Sales Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Womens Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life Jensen Huang to Face First Public Hearing Over Spy Scandal Dec. 3, 2026 02:41 UP NEXT Meet the Marine-Turned-Pastry Chef With a Booming Pie Shop 05:58 TODAY Shines Light on Merriest Main Street in Kennebunkport 03:04 TODAY Exclusive: See the Most-Liked TikTok of 2026 00:40 Ex-NASA Contractor Steals Wheel From Lunar Rover to Sell Online 00:52 Tourist Attacked by Crocodile Near Beach-Front Resort in Mexico 02:16 Judge Pauses Washington State Ban on Transgender Sports 00:31 Some of the Holiday Season’s Hottest Gifts? Nostalgic Tech! 02:53 Troy Aikman to Leave ESPN After 2026 NFL Season 03:29 California Rocked By Second Earthquake in a Week 00:34 Fort Hood Shooting Survivors Prepare for Gunman’s Execution 01:59 Judge Extends Block on Trump’s Arch; Trump Announces Pardons 01:41 Bipartisan Lawmakers Grill Jensen Huang Over Chips and Affair 05:35 How Lush Bath Bombs Are Made From Start to Finish 04:54 Amazon Pulls Some AI Toys After NBC Report on Safety Concerns 02:24 Delta Flights Disrupted Following Tech Outage 00:23 Kyle Kennedy Died From ‘Complications of Blunt Force Injuries’ 02:50 Al Roker’s Forecast: Storm Moves East After Battering West Coast 01:41 Federal School Lunch Overhaul Would Cut Sugar, Increase Protein 02:19 Russian Drone Attacks Across Ukraine Kill Dozens 02:20 Supreme Co"
+      "fullText": "New Holiday Boxes Just Dropped — Get One for Up to 77% Off IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Shop the Show Gifts We Love Deals and Sales Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Womens Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life Jensen Huang to Face First Public Hearing Over Spy Scandal Dec. 3, 2026 02:41 UP NEXT Holiday Shipping Tips: Important Deadlines, Delivery Prices, More 04:29 5 Travel Destinations Perfect for a Last-Minute Holiday Getaway 04:05 Luigi Mangione Says He is ‘Truly Sorry’ for Insurance CEO Murder 02:09 US F-16 Downed by ‘Incorrect Targeting’ Near Strait of Hormuz 00:34 2026 Kennedy Center Honors to Take Place at Different Venue 02:13 What the Transcript From Jensen Huang’s Testimony Reveals 02:27 Israel’s Gadi Eisenkot Moves to Oust Benjamin Netanyahu 01:11 Sen. Chuck Schumer to Retire in 2028 After Nearly 50 Years 02:20 Tornadoes Tear Through South Leaving Dozens of People Injured 03:21 Meet the Marine-Turned-Pastry Chef With a Booming Pie Shop 05:58 TODAY Shines Light on Merriest Main Street in Kennebunkport 03:04 TODAY Exclusive: See the Most-Liked TikTok of 2026 00:40 Ex-NASA Contractor Steals Wheel From Lunar Rover to Sell Online 00:52 Tourist Attacked by Crocodile Near Beach-Front Resort in Mexico 02:16 Judge Pauses Washington State Ban on Transgender Sports 00:31 Some of the Holiday Season’s Hottest Gifts? Nostalgic Tech! 02:53 Troy Aikman to Leave ESPN After 2026 NFL Season 03:29 California Rocked By Second Earthquake in a Week 00:34 Fort Hood Shooting Survivors Prepare for Gunman’s Executio"
     },
     {
       "s": "CNBC Tech",
@@ -130,7 +160,7 @@
       "m": "12. 03. AM 05:35",
       "ts": 1796276136000,
       "stocks": [],
-      "fullText": "Powerful storm and tornadoes hit southern U.S. states"
+      "fullText": "Notre Dame unveils six new stained glass windows"
     },
     {
       "s": "CNBC Tech",
@@ -140,7 +170,7 @@
       "m": "12. 03. AM 02:11",
       "ts": 1796263900000,
       "stocks": [],
-      "fullText": "Powerful storm and tornadoes hit southern U.S. states"
+      "fullText": "Notre Dame unveils six new stained glass windows"
     },
     {
       "s": "CNBC Tech",
@@ -150,7 +180,7 @@
       "m": "12. 01. PM 05:11",
       "ts": 1796145113000,
       "stocks": [],
-      "fullText": "Powerful storm and tornadoes hit southern U.S. states"
+      "fullText": "Notre Dame unveils six new stained glass windows"
     },
     {
       "s": "CNBC Tech",
@@ -160,17 +190,7 @@
       "m": "12. 01. PM 03:16",
       "ts": 1796138214000,
       "stocks": [],
-      "fullText": "Powerful storm and tornadoes hit southern U.S. states"
-    },
-    {
-      "s": "CNBC Tech",
-      "t": "Nvidia expands its programs to combat chip smuggling",
-      "d": "As Nvidia CEO Jensen Huang prepares to testify on Capitol Hill, the company unveils new initiatives aimed at combating chip smuggling. NBC News’ Ryan Nobles reports on the latest developments, including President Trump’s support for Huang and what’s next for the company.",
-      "u": "https://www.nbcnews.com/video/nvidia-expands-its-programs-to-combat-chip-smuggling-274352709799",
-      "m": "11. 30. PM 04:04",
-      "ts": 1796054665000,
-      "stocks": [],
-      "fullText": "Powerful storm and tornadoes hit southern U.S. states"
+      "fullText": "Notre Dame unveils six new stained glass windows"
     }
   ]
 }
