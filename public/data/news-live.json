@@ -1,36 +1,56 @@
 {
-  "updatedAt": "2026-12-07T15:58:42.991Z",
-  "count": 19,
+  "updatedAt": "2026-12-08T04:51:02.176Z",
+  "count": 17,
   "items": [
     {
-      "s": "Bloomberg Tech",
-      "t": "Very Possible Nvidia CEO Huang Gets Fired Again, Says Seaport's Goldberg",
-      "d": "Jay Goldberg, Seaport Securities senior analyst, says it's very possible that Nvidia CEO Jensen Huang gets fired again after being reinstated. He speaks about Nvidia's decision to delay release of a SEC report and the tech giant's future.  (Source: Bloomberg)",
-      "u": "https://www.bloomberg.com/news/videos/2026-12-07/very-possible-nvidia-s-huang-gets-fired-goldberg-says-video",
-      "m": "12. 07. PM 03:25",
-      "ts": 1796657158000,
-      "stocks": [],
-      "fullText": ""
-    },
-    {
       "s": "동아일보",
-      "t": "스파이 대 스파이[임용한의 전쟁사]〈445〉",
-      "d": "젠슨 황 엔비디아 최고경영자(CEO)의 불륜 스캔들로 세계가 뜨겁다. 미인계를 이용한 중국의 스파이 사건이라는 의혹을 받지만 아직 진상은 밝혀지지 않았다. 첩보전의 세계는 속고 속이는 승부다. 적의 정보 하나를 알아내는 것보다 정보 10개를 주고 하나를 속이는 것이 더 중요할 수도 있다. 이번 사건에서도 20여 년 뒤 예상치 못한 충격적인 진실이 공개될지 모를 일이다.  첩보전의 역사는 전쟁의 역사와 거의 맞먹는다. 손자병법에도 스파이 활용법을 담은 ‘용간편(用間篇)’이 있다. 손자는 스파이의 종류를 5가지로 정리했다. 고정간첩인 향간, 적의 관리를 매수하는 내간, 거짓 첩보를 전달하는 사간, 이중간첩인 반간, 적진에 들어가 특수임무를 하고 빠져나오는 현대 특수부대 격인 생간이 있다. 스파이의 용도는 적의 ",
-      "u": "https://www.donga.com/news/Opinion/article/all/20261207/135159024/2",
-      "m": "12. 07. PM 02:00",
-      "ts": 1796652000000,
+      "t": "믿은 ‘오른팔’마저…“젠슨 황, 방중때 개인기기 가져가…무슨 생각인지”",
+      "d": "중국 스파이 의심 여성과의 불륜 및 대중(對中) 반도체 유출 의혹에 휩싸인 젠슨 황 엔비디아 최고경영자(CEO)가 ‘오른팔’로 불리는 최측근인 팀 테터 엔비디아 법무총괄의 증언으로 또다시 난관에 부딪혔다. 테터는 황 CEO가 개인 전자기기를 중국에 가져간 데 대해 “젠슨이 무슨 생각을 했는지 모르겠다”며 비판했다. 또 중국으로의 반도체 밀수 의혹을 받고 있는 데이터센터 업체 메가스피드와의 거래 중단 경위에 대해서도 황 CEO와 정면으로 배치되는 증언을 내놨다.7일(현지 시간) 미 하원 외교위원회와 미중전략경쟁특별위원회는 앞서 2일 약 9시간 반에 걸쳐 진행된 테터 법무총괄의 비공개 청문회 증언 녹취록 183쪽을 공개했다. 테터는 자신은 중국 출장 당시 평소 사용하던 노트북과 휴대전화 대신 별도의 기기를 가져",
+      "u": "https://www.donga.com/news/Inter/article/all/20261208/135160815/1",
+      "m": "12. 08. AM 02:27",
+      "ts": 1796696820000,
       "stocks": [],
-      "fullText": "공유하기 공유하기 SNS 퍼가기 카카오톡으로 공유하기 페이스북으로 공유하기 트위터로 공유하기 URL 복사 창 닫기"
+      "fullText": "곽도영 기자 구독"
+    },
+    {
+      "s": "CNBC Tech",
+      "t": "NVIDIA stock slide worsens even as Vice President Vance supports Huang",
+      "d": "NVIDIA stock is now down 46% from its peak in October as the details of CEO Jensen Huang’s testimony gain scrutiny. NBC News’ Brian Cheung reports.",
+      "u": "https://www.nbcnews.com/nightly-news/video/nvidia-stock-slide-worsens-even-as-vice-president-vance-supports-huang-274815557796",
+      "m": "12. 07. PM 11:51",
+      "ts": 1796687517000,
+      "stocks": [],
+      "fullText": "NBC News NOW Common Ground: Bipartisan immigration reform"
     },
     {
       "s": "Bloomberg Tech",
-      "t": "Stocks Waver as Huang Faces More Hearings; EU to Launch Tariff Measures",
-      "d": "US equity futures waver as extended trading hours begin and Nvidia CEO Jensen Huang prepares for more questions on Capitol Hill, this week by the House Intelligence Committee. Cybersecurity and quantum-computing stocks rise after Anthropic and OpenAI said that they will speed up encryption efforts by the end of the first half of 2027. The EU will propose trade measures to reduce reliance on some g",
-      "u": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-brief-12-07-2026-video",
-      "m": "12. 07. PM 01:04",
-      "ts": 1796648697000,
+      "t": "Nvidia's Teter Surprised by CEO Huang's Non-Answers",
+      "d": "The 183-page transcript of Nvidia General Counsel Tim Teter's private briefing with House lawmakers it now out. In it, we learn a little bit about what Teter thought about Jensen Huang returning to the company as CEO. Bloomberg's Mike Shepard reports on what we know so far.  (Source: Bloomberg)",
+      "u": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-teter-surprised-by-huang-s-non-answers-video",
+      "m": "12. 07. PM 11:28",
+      "ts": 1796686108000,
       "stocks": [],
       "fullText": ""
+    },
+    {
+      "s": "Bloomberg Tech",
+      "t": "Nvidia Board Asked If Top Lawyer Would Resign When CEO Came Back",
+      "d": "Nvidia Corp. asked its top lawyer whether he would resign if the company moved to reinstate Jensen Huang as chief executive officer, suggesting it was concerned about fallout from the decision.",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back",
+      "m": "12. 07. PM 09:42",
+      "ts": 1796679721000,
+      "stocks": [],
+      "fullText": ""
+    },
+    {
+      "s": "CNBC Tech",
+      "t": "Nvidia’s top lawyer told lawmakers he can’t explain why Jensen Huang took personal devices to China",
+      "d": "Nvidia’s top lawyer, Tim Teter, told House lawmakers in hours of closed-door testimony that he didn’t “know what Jensen was thinking” in taking his personal devices to China, according to a transcript released Monday.",
+      "u": "https://www.nbcnews.com/business/corporations/nvidias-top-lawyer-dont-know-jensen-was-thinking-taking-devices-china-rcna613331",
+      "m": "12. 07. PM 09:28",
+      "ts": 1796678893000,
+      "stocks": [],
+      "fullText": "Artificial intelligence Nvidia’s top lawyer told lawmakers he can’t explain why Jensen Huang took personal devices to China A transcript of Tim Teter’s testimony before leaders of the House Select Committee on China and House Foreign Affairs Committee contains new details. Listen to this article with a free profile 00:00 00:00 Nvidia general counsel Tim Teter sat for a closed-door interview in the Rayburn House Office Building on Wednesday. Anna Moneymaker / Getty Share Add NBC News to Google Dec. 7, 2026, 4:28 PM EST / Updated Dec. 7, 2026, 5:23 PM EST By Steve Kopack Nvidia’s top lawyer, Tim Teter, told House lawmakers in hours of closed-door testimony that he didn’t “know what Jensen was thinking” in taking his personal devices to China, according to a transcript released Monday. Asked by Rep. John Moolenaar, R-Mich., if it surprised him that Nvidia CEO Jensen Huang brought his personal devices to China, Teter replied, “Maybe a little. A lot of other employees don’t.” Teter told lawmakers that other employees often “bring loaners” and “things like that.” “I don’t know what Jensen was thinking about that,” Teter said. The transcript was the result of almost a full day of closed-door testimony under oath Wednesday before leaders of the House Select Committee on China and House Foreign Affairs Committee. The interview also covered Alice Huang, the woman who U.S. intelligence agencies determined was a Chinese asset and who had an affair with Jensen Huang from late 2024 to early 2026. Teter said he first learned of the affair while he was driving to a meeting, and as the result of a news article. “I had a communication with Jensen where he acknowledged it,” Teter said. “It was before the article came out. If you look at the article, there’s no statement from us. It says, ‘Nvidia declined to comment.’ Well, that’s why,” he said. That appears to reference the Financial Times, which on Nov. 6 reported a story with the headline “ US believes Nvidia’s Huang had romantic relationship with alleged Chinese spy. ” “Do you think Jensen Huang was targeted in a relationship with Alice Huang?” Moolenaar asked Teter. “I don’t know,” Teter replied, adding that he hoped that the ongoing Nvidia board probe into Huang’s conduct finds that out. Lawmakers at one point asked Teter, “Would you consider it to be an internal security issue to have an affair with a Chinese intelligence asset?” “Well, it’s certainly not a good thing,” he replied. “I think it would -- if someone had an affair with a Chinese intelligence asset and they had access to Nvidia information, you’d want that to stop right away.” But Teter also said that apart from Nvidia’s cybersecurity program, which he described as “robust,” the company had nothing more than “some basic trainings from the HR team or the security team” about counterintelligence risks. During the interview, Teter expressed surprise about China’s interest in Nvidia, responding “No” when he was asked about his awareness of China’s Min"
     },
     {
       "s": "CNBC Tech",
@@ -40,27 +60,7 @@
       "m": "12. 07. PM 12:30",
       "ts": 1796646619000,
       "stocks": [],
-      "fullText": "New Holiday Boxes Just Dropped — Get One for Up to 77% Off IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Shop the Show Gifts We Love Deals and Sales Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Womens Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life What the Transcript From Jensen Huang’s Testimony Reveals Dec. 7, 2026 02:27 Holiday Shipping Tips: Important Deadlines, Delivery Prices, More 04:29 5 Travel Destinations Perfect for a Last-Minute Holiday Getaway 04:05 Luigi Mangione Says He is ‘Truly Sorry’ for Insurance CEO Murder 02:09 US F-16 Downed by ‘Incorrect Targeting’ Near Strait of Hormuz 00:34 2026 Kennedy Center Honors to Take Place at Different Venue 02:13 Now Playing What the Transcript From Jensen Huang’s Testimony Reveals 02:27 UP NEXT Israel’s Gadi Eisenkot Moves to Oust Benjamin Netanyahu 01:11 Sen. Chuck Schumer to Retire in 2028 After Nearly 50 Years 02:20 Tornadoes Tear Through South Leaving Dozens of People Injured 03:21 Meet the Marine-Turned-Pastry Chef With a Booming Pie Shop 05:58 TODAY Shines Light on Merriest Main Street in Kennebunkport 03:04 TODAY Exclusive: See the Most-Liked TikTok of 2026 00:40 Ex-NASA Contractor Steals Wheel From Lunar Rover to Sell Online 00:52 Tourist Attacked by Crocodile Near Beach-Front Resort in Mexico 02:16 Judge Pauses Washington State Ban on Transgender Sports 00:31 Some of the Holiday Season’s Hottest Gifts? Nostalgic Tech! 02:53 Troy Aikman to Leave ESPN After 2026 NFL Season 03:29 California Rocked By Second Earthquake in a Week 00:34 Fort Hood Shooting Survivors Prepare for Gunman"
-    },
-    {
-      "s": "Bloomberg Tech",
-      "t": "Nvidia’s Huang to Face More Lawmaker Questions as Crisis Deepens",
-      "d": "Nvidia Chief Executive Officer Jensen Huang will head back to Washington this week for more questions on his role in the crisis engulfing his company, appearing in a classified session with the House Intelligence Committee Thursday. Nvidia also faces a Wednesday deadline to file a delayed quarterly financial statement. Michael Shepard reports on Bloomberg Television. (Source: Bloomberg)",
-      "u": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-huang-to-face-more-questions-as-crisis-deepens-video",
-      "m": "12. 07. AM 11:49",
-      "ts": 1796644147000,
-      "stocks": [],
-      "fullText": ""
-    },
-    {
-      "s": "Bloomberg Tech",
-      "t": "Nvidia’s Huang to Confront More Questions as Crisis Worsens",
-      "d": "Nvidia Corp. Chief Executive Officer Jensen Huang has tried to contain the crisis engulfing his company since returning to the helm two weeks ago. Instead, it has only worsened.",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
-      "m": "12. 06. PM 11:52",
-      "ts": 1796601149000,
-      "stocks": [],
-      "fullText": ""
+      "fullText": "New Holiday Boxes Just Dropped — Get One for Up to 77% Off IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Shop the Show Gifts We Love Deals and Sales Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Womens Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life What the Transcript From Jensen Huang’s Testimony Reveals Dec. 7, 2026 02:27 Michael Jordan’s Rookie SI Cover Sells for Record $561,000 00:31 Holiday Shipping Tips: Important Deadlines, Delivery Prices, More 04:29 5 Travel Destinations Perfect for a Last-Minute Holiday Getaway 04:05 Luigi Mangione Says He is ‘Truly Sorry’ for Insurance CEO Murder 02:09 US F-16 Downed by ‘Incorrect Targeting’ Near Strait of Hormuz 00:34 2026 Kennedy Center Honors to Take Place at Different Venue 02:13 Now Playing What the Transcript From Jensen Huang’s Testimony Reveals 02:27 UP NEXT Israel’s Gadi Eisenkot Moves to Oust Benjamin Netanyahu 01:11 Sen. Chuck Schumer to Retire in 2028 After Nearly 50 Years 02:20 Tornadoes Tear Through South Leaving Dozens of People Injured 03:21 Meet the Marine-Turned-Pastry Chef With a Booming Pie Shop 05:58 TODAY Shines Light on Merriest Main Street in Kennebunkport 03:04 TODAY Exclusive: See the Most-Liked TikTok of 2026 00:40 Ex-NASA Contractor Steals Wheel From Lunar Rover to Sell Online 00:52 Tourist Attacked by Crocodile Near Beach-Front Resort in Mexico 02:16 Judge Pauses Washington State Ban on Transgender Sports 00:31 Some of the Holiday Season’s Hottest Gifts? Nostalgic Tech! 02:53 Troy Aikman to Leave ESPN After 2026 NFL Season 03:29 California Rocked By Second Earthquak"
     },
     {
       "s": "CNBC Tech",
@@ -70,7 +70,7 @@
       "m": "12. 06. PM 03:10",
       "ts": 1796569846000,
       "stocks": [],
-      "fullText": "Justice Department Attorney general says he’s seen no evidence Nvidia CEO Jensen Huang broke the law Attorney General Todd Blanche said that the Justice Department does not have “evidence that Nvidia is violating our criminal laws, and we do view them as agood corporate citizen.” Listen to this article with a free profile 00:00 00:00 Todd Blanche says he doesn’t believe Jensen Huang, Nvidia broke laws: Full interview 12:59 Get more news Live on Share Add NBC News to Google Dec. 6, 2026, 10:10 AM EST / Updated Dec. 6, 2026, 10:53 AM EST By Megan Brand Attorney General Todd Blanche said on NBC’s “Meet the Press” that he did not believe “based on watching the hearing” that Nvidia CEO Jensen Huang or the company had broken any laws. Blanche said the Justice Department has “multiple investigations” into how companies that Nvidia sells products to are moving products into China. “What we investigate is, how are these companies getting these servers to China?” Blanche said. “And to do that, they have to lie to Nvidia. So there’s false paperwork, and you’ve seen there’s photographs they create that are completely fictitious, claiming to Nvidia, ‘We’re complying with U.S. laws as you’re telling us we have to.’” NBC News has previously reported that the Justice Department has served Nvidia with subpoenas as the department is looking into potential export control violations by the companies Megaspeed and Super Micro. Megaspeed employed Alice Huang, the alleged potential Chinese spy with whom Jensen Huang had an affair. Nvidia was subpoenaed as a witness, not as the subject of the investigation, NBC News reported. The attorney general said on Sunday that the Justice Department would “continue to make sure Nvidia is doing the right thing with respect to their compliance program” and not violating laws, but maintained that he did not have evidence of any criminal wrongdoing. “I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a a good corporate citizen,” Blanche said. Nvidia CEO Jensen Huang testifies during a Senate Banking, Housing and Urban Affairs Committee hearing in the Dirksen Senate Office Building on Capitol Hill on Thursday. Anna Moneymaker / Getty Huang testified before Congress last week in tense hours-long hearings, where he faced hostile questions from both Democrats and Republicans. The hearings marked a rare moment of bipartisan unity as lawmakers from both sides of the aisle expressed deep concerns over the tech giant’s handling of export controls, national security issues and Huang’s multiple affairs, including with an alleged potential Chinese spy. Blanche did not rule out the Justice Department speaking with Huang, noting that the decision was up to prosecutors. Asked whether the DOJ has ever questioned Huang about Nvidia’s chips being smuggled to China, Blanche declined to answer directly. For Subscribers FOR SUBSCRIBERS Americans’ confidenc"
+      "fullText": "Justice Department Attorney general says he’s seen no evidence Nvidia CEO Jensen Huang broke the law Attorney General Todd Blanche said that the Justice Department does not have “evidence that Nvidia is violating our criminal laws, and we do view them as agood corporate citizen.” Listen to this article with a free profile 00:00 00:00 Todd Blanche says he doesn’t believe Jensen Huang, Nvidia broke laws: Full interview 12:59 Get more news Live on Share Add NBC News to Google Dec. 6, 2026, 10:10 AM EST / Updated Dec. 6, 2026, 10:53 AM EST By Megan Brand Attorney General Todd Blanche said on NBC’s “Meet the Press” that he did not believe “based on watching the hearing” that Nvidia CEO Jensen Huang or the company had broken any laws. Blanche said the Justice Department has “multiple investigations” into how companies that Nvidia sells products to are moving products into China. “What we investigate is, how are these companies getting these servers to China?” Blanche said. “And to do that, they have to lie to Nvidia. So there’s false paperwork, and you’ve seen there’s photographs they create that are completely fictitious, claiming to Nvidia, ‘We’re complying with U.S. laws as you’re telling us we have to.’” NBC News has previously reported that the Justice Department has served Nvidia with subpoenas as the department is looking into potential export control violations by the companies Megaspeed and Super Micro. Megaspeed employed Alice Huang, the alleged potential Chinese spy with whom Jensen Huang had an affair. Nvidia was subpoenaed as a witness, not as the subject of the investigation, NBC News reported. The attorney general said on Sunday that the Justice Department would “continue to make sure Nvidia is doing the right thing with respect to their compliance program” and not violating laws, but maintained that he did not have evidence of any criminal wrongdoing. “I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a a good corporate citizen,” Blanche said. Nvidia CEO Jensen Huang testifies during a Senate Banking, Housing and Urban Affairs Committee hearing in the Dirksen Senate Office Building on Capitol Hill on Thursday. Anna Moneymaker / Getty Huang testified before Congress last week in tense hours-long hearings, where he faced hostile questions from both Democrats and Republicans. The hearings marked a rare moment of bipartisan unity as lawmakers from both sides of the aisle expressed deep concerns over the tech giant’s handling of export controls, national security issues and Huang’s multiple affairs, including with an alleged potential Chinese spy. Blanche did not rule out the Justice Department speaking with Huang, noting that the decision was up to prosecutors. Asked whether the DOJ has ever questioned Huang about Nvidia’s chips being smuggled to China, Blanche declined to answer directly. For Subscribers FOR SUBSCRIBERS Stadium seating and "
     },
     {
       "s": "CNBC Tech",
@@ -100,17 +100,7 @@
       "m": "12. 05. AM 12:43",
       "ts": 1796431415000,
       "stocks": [],
-      "fullText": "Notre Dame unveils six new stained glass windows"
-    },
-    {
-      "s": "CNBC Tech",
-      "t": "Jensen Huang lost his security clearance and is ‘unlikely’ to get it back, Trump official says",
-      "d": "Energy Secretary Chris Wright said “no one’s made a request” to reinstate the NVIDIA CEO’s clearance, which gave him access to national security projects.",
-      "u": "https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905",
-      "m": "12. 04. PM 11:12",
-      "ts": 1796425964000,
-      "stocks": [],
-      "fullText": "National Security Jensen Huang lost his security clearance and is ‘unlikely’ to get it back, Trump official says Energy Secretary Chris Wright said “no one’s made a request” to reinstate Huang’s clearance, which previously gave him access to national security projects. Listen to this article with a free profile 00:00 00:00 Energy Sec. Wright says Jensen Huang lost his security clearance, ‘unlikely’ to get it back 10:42 Get more news Live on Share Add NBC News to Google Dec. 4, 2026, 6:12 PM EST By Kyla Guilfoil Energy Secretary Chris Wright said Friday there are “no plans” to reinstate embattled Nvidia CEO Jensen Huang ’s security clearance to government labs that include sensitive nuclear information. “It was revoked when he left Nvidia,” Wright said in an interview with NBC News’ “Meet the Press NOW.” “You know, it’s not necessarily a security clearance for Jensen as a human. It’s for Jensen as the leader of Nvidia.” Huang resigned from Nvidia in mid-November. He was reinstated later that month after President Donald Trump’s urging. Asked whether Huang was granted clearance again after being reinstated as CEO, Wright said, “No one’s made a request for a clearance back at all.” “There’s many other people from Nvidia and from other high-tech providers that work with us to build our supercomputer systems and design those systems to be tailored for our applications,” he said. “So no plans for a reinstated clearance for Jensen.” Chris Wright in the Oval Office of the White House on July 14. Graeme Sloan / Bloomberg via Getty Wright did not rule out granting Huang clearance at some point, nor would he assert that Huang should no longer have access after acknowledging in his congressional testimony this week that chips were smuggled to China under his leadership. “Well, I don’t think we know all the facts yet, but I think that’s quite unlikely,” Wright said regarding a new security clearance for Huang. Nvidia CEO Jensen Huang testifies during a Senate Banking, Housing and Urban Affairs Committee hearing on Dec. 3. Anna Moneymaker / Getty Wright said that Huang received clearance because Nvidia was building “incredibly important computing systems that we use not just for science at our national labs, but also for national security projects.” “But these are not blanket entrances to all the secrets of our labs and of our defense programs,” he added. “They are need-to-know information to help design computer systems that’ll best aid our efforts.” Pressed by members of Congress, Huang said this week that he did not mention contact with Alice Huang, a woman with whom he had an affair and who is accused of spying for China, in his security clearance form. For Subscribers FOR SUBSCRIBERS Americans’ confidence in the military drops amid Iran war, survey finds FOR SUBSCRIBERS Here’s the person who solicited $25M from Nvidia for the White House ballroom FOR SUBSCRIBERS Inside Poland’s push to bolster NATO’s eastern flank against Russia FOR SUBSCRIBERS Google emp"
+      "fullText": "NBC News NOW Common Ground: Bipartisan immigration reform"
     },
     {
       "s": "CNBC Tech",
@@ -120,7 +110,7 @@
       "m": "12. 04. PM 10:38",
       "ts": 1796423923000,
       "stocks": [],
-      "fullText": "Notre Dame unveils six new stained glass windows"
+      "fullText": "NBC News NOW Common Ground: Bipartisan immigration reform"
     },
     {
       "s": "CNBC Tech",
@@ -140,7 +130,7 @@
       "m": "12. 03. PM 11:44",
       "ts": 1796341486000,
       "stocks": [],
-      "fullText": "Notre Dame unveils six new stained glass windows"
+      "fullText": "NBC News NOW Common Ground: Bipartisan immigration reform"
     },
     {
       "s": "CNBC Tech",
@@ -150,7 +140,7 @@
       "m": "12. 03. PM 12:25",
       "ts": 1796300722000,
       "stocks": [],
-      "fullText": "New Holiday Boxes Just Dropped — Get One for Up to 77% Off IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Shop the Show Gifts We Love Deals and Sales Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Womens Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life Jensen Huang to Face First Public Hearing Over Spy Scandal Dec. 3, 2026 02:41 UP NEXT Holiday Shipping Tips: Important Deadlines, Delivery Prices, More 04:29 5 Travel Destinations Perfect for a Last-Minute Holiday Getaway 04:05 Luigi Mangione Says He is ‘Truly Sorry’ for Insurance CEO Murder 02:09 US F-16 Downed by ‘Incorrect Targeting’ Near Strait of Hormuz 00:34 2026 Kennedy Center Honors to Take Place at Different Venue 02:13 What the Transcript From Jensen Huang’s Testimony Reveals 02:27 Israel’s Gadi Eisenkot Moves to Oust Benjamin Netanyahu 01:11 Sen. Chuck Schumer to Retire in 2028 After Nearly 50 Years 02:20 Tornadoes Tear Through South Leaving Dozens of People Injured 03:21 Meet the Marine-Turned-Pastry Chef With a Booming Pie Shop 05:58 TODAY Shines Light on Merriest Main Street in Kennebunkport 03:04 TODAY Exclusive: See the Most-Liked TikTok of 2026 00:40 Ex-NASA Contractor Steals Wheel From Lunar Rover to Sell Online 00:52 Tourist Attacked by Crocodile Near Beach-Front Resort in Mexico 02:16 Judge Pauses Washington State Ban on Transgender Sports 00:31 Some of the Holiday Season’s Hottest Gifts? Nostalgic Tech! 02:53 Troy Aikman to Leave ESPN After 2026 NFL Season 03:29 California Rocked By Second Earthquake in a Week 00:34 Fort Hood Shooting Survivors Prepare for Gunman’s Executio"
+      "fullText": "New Holiday Boxes Just Dropped — Get One for Up to 77% Off IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Shop the Show Gifts We Love Deals and Sales Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Womens Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life Jensen Huang to Face First Public Hearing Over Spy Scandal Dec. 3, 2026 02:41 UP NEXT Michael Jordan’s Rookie SI Cover Sells for Record $561,000 00:31 Holiday Shipping Tips: Important Deadlines, Delivery Prices, More 04:29 5 Travel Destinations Perfect for a Last-Minute Holiday Getaway 04:05 Luigi Mangione Says He is ‘Truly Sorry’ for Insurance CEO Murder 02:09 US F-16 Downed by ‘Incorrect Targeting’ Near Strait of Hormuz 00:34 2026 Kennedy Center Honors to Take Place at Different Venue 02:13 What the Transcript From Jensen Huang’s Testimony Reveals 02:27 Israel’s Gadi Eisenkot Moves to Oust Benjamin Netanyahu 01:11 Sen. Chuck Schumer to Retire in 2028 After Nearly 50 Years 02:20 Tornadoes Tear Through South Leaving Dozens of People Injured 03:21 Meet the Marine-Turned-Pastry Chef With a Booming Pie Shop 05:58 TODAY Shines Light on Merriest Main Street in Kennebunkport 03:04 TODAY Exclusive: See the Most-Liked TikTok of 2026 00:40 Ex-NASA Contractor Steals Wheel From Lunar Rover to Sell Online 00:52 Tourist Attacked by Crocodile Near Beach-Front Resort in Mexico 02:16 Judge Pauses Washington State Ban on Transgender Sports 00:31 Some of the Holiday Season’s Hottest Gifts? Nostalgic Tech! 02:53 Troy Aikman to Leave ESPN After 2026 NFL Season 03:29 California Rocked By Second Earthquake in a Week"
     },
     {
       "s": "CNBC Tech",
@@ -160,7 +150,7 @@
       "m": "12. 03. AM 05:35",
       "ts": 1796276136000,
       "stocks": [],
-      "fullText": "Notre Dame unveils six new stained glass windows"
+      "fullText": "NBC News NOW Common Ground: Bipartisan immigration reform"
     },
     {
       "s": "CNBC Tech",
@@ -170,7 +160,7 @@
       "m": "12. 03. AM 02:11",
       "ts": 1796263900000,
       "stocks": [],
-      "fullText": "Notre Dame unveils six new stained glass windows"
+      "fullText": "NBC News NOW Common Ground: Bipartisan immigration reform"
     },
     {
       "s": "CNBC Tech",
@@ -180,17 +170,7 @@
       "m": "12. 01. PM 05:11",
       "ts": 1796145113000,
       "stocks": [],
-      "fullText": "Notre Dame unveils six new stained glass windows"
-    },
-    {
-      "s": "CNBC Tech",
-      "t": "Jensen Huang says he does not believe he shared sensitive information with Alice Huang",
-      "d": "In a prepared statement, Nvidia CEO Jensen Huang tells lawmakers he does not believe he shared &#34;sensitive or confidential information&#34; about the company with Alice Huang, who is suspected of being a Chinese spy.",
-      "u": "https://www.nbcnews.com/video/jensen-huang-says-he-does-not-believe-he-shared-sensitive-information-with-alice-huang-274424389776",
-      "m": "12. 01. PM 03:16",
-      "ts": 1796138214000,
-      "stocks": [],
-      "fullText": "Notre Dame unveils six new stained glass windows"
+      "fullText": "NBC News NOW Common Ground: Bipartisan immigration reform"
     }
   ]
 }
