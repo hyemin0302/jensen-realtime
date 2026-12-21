@@ -1,6 +1,6 @@
 {
   "version": "2.1",
-  "updatedAt": "2026-11-10T21:43:45.792Z",
+  "updatedAt": "2026-12-21T16:29:25.846Z",
   "updatedBy": "news-agent",
   "events": [
     {
@@ -27711,6 +27711,111 @@
           "en": "COEX"
         },
         "undef": true,
+        "pct": null,
+        "sub": null,
+        "cur": false
+      },
+      "insight": null,
+      "views": {
+        "timeline": false,
+        "news_card": false,
+        "map_pin": true
+      },
+      "_auto_loc": true
+    },
+    {
+      "id": "evt_auto_loc_four-seasons",
+      "type": "visit",
+      "is_new": true,
+      "source_count": 3,
+      "status": "planned",
+      "status_label": {
+        "ko": "예상",
+        "en": "expected"
+      },
+      "confidence": "expected",
+      "confidence_label": {
+        "ko": "예상 (자동)",
+        "en": "expected (auto)"
+      },
+      "title": {
+        "ko": "광화문 포시즌스호텔 (뉴스 감지)",
+        "en": "Four Seasons Gwanghwamun (auto)"
+      },
+      "url": "https://www.today.com/video/lutnick-to-face-grilling-over-nvidia-chips-smuggled-into-china-275430469708",
+      "location": {
+        "name": {
+          "ko": "포시즌스호텔 서울",
+          "en": "Four Seasons Hotel Seoul"
+        },
+        "address": "서울 종로구 새문안로",
+        "lat": 37.5714,
+        "lng": 126.9748
+      },
+      "datetime": null,
+      "datetime_display": {
+        "ko": "방한 중 (뉴스 감지)",
+        "en": "During visit (auto)"
+      },
+      "timeline_order": null,
+      "timeline_badge": null,
+      "description": {
+        "ko": "젠슨 황 숙소 · 미팅 장소",
+        "en": "Jensen's hotel & meeting venue"
+      },
+      "summary": {
+        "ko": [
+          "뉴스 본문 키워드 자동 감지"
+        ],
+        "en": [
+          "Auto-detected from article body"
+        ]
+      },
+      "related_stocks": [],
+      "sources": [
+        {
+          "publisher": {
+            "ko": "CNBC Tech",
+            "en": "CNBC Tech"
+          },
+          "title": {
+            "ko": "Lutnick to Testify on Nvidia, Jensen Huang and Smuggled AI Chips",
+            "en": "Lutnick to Testify on Nvidia, Jensen Huang and Smuggled AI Chips"
+          },
+          "url": "https://www.today.com/video/lutnick-to-face-grilling-over-nvidia-chips-smuggled-into-china-275430469708",
+          "time": "12. 17. PM 12:28"
+        },
+        {
+          "publisher": {
+            "ko": "CNBC Tech",
+            "en": "CNBC Tech"
+          },
+          "title": {
+            "ko": "Jensen Huang Admits to More Affairs With Foreign Nationals",
+            "en": "Jensen Huang Admits to More Affairs With Foreign Nationals"
+          },
+          "url": "https://www.today.com/video/jensen-huang-scandals-sends-nvidia-stock-plummeting-275358277770",
+          "time": "12. 16. PM 12:21"
+        },
+        {
+          "publisher": {
+            "ko": "CNBC Tech",
+            "en": "CNBC Tech"
+          },
+          "title": {
+            "ko": "What Are the Political Stakes in the Nvidia Scandal?",
+            "en": "What Are the Political Stakes in the Nvidia Scandal?"
+          },
+          "url": "https://www.today.com/video/what-are-the-political-stakes-in-the-nvidia-scandal-275097157776",
+          "time": "12. 11. PM 01:15"
+        }
+      ],
+      "map_pin": {
+        "label": {
+          "ko": "포시즌스",
+          "en": "Four Seasons"
+        },
+        "undef": false,
         "pct": null,
         "sub": null,
         "cur": false
