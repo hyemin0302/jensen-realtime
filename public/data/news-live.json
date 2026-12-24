@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-23T23:24:53.915Z",
-  "count": 5,
+  "updatedAt": "2026-12-24T03:32:58.840Z",
+  "count": 6,
   "items": [
+    {
+      "s": "조선일보",
+      "t": "젠슨황 “AI 반도체 中 밀반입 막기 위해 사업모델 바꿀 것”",
+      "d": "",
+      "u": "https://www.chosun.com/economy/tech_it/2026/12/24/ME3KFINCMRAGBA4IDEA6XAVDM4/",
+      "m": "12. 23. PM 03:32",
+      "ts": 1798039920000,
+      "stocks": [],
+      "fullText": ""
+    },
     {
       "s": "CNBC Tech",
       "t": "Lutnick expects Alice Huang could be indicted ‘very soon’",
@@ -10,7 +20,7 @@
       "m": "12. 17. PM 03:00",
       "ts": 1797519638000,
       "stocks": [],
-      "fullText": "See the fatal moment a Texas warehouse collapses"
+      "fullText": "New angle shows SpaceX first double catch of Starship"
     },
     {
       "s": "CNBC Tech",
@@ -30,7 +40,7 @@
       "m": "12. 16. PM 11:54",
       "ts": 1797465278000,
       "stocks": [],
-      "fullText": "See the fatal moment a Texas warehouse collapses"
+      "fullText": "New angle shows SpaceX first double catch of Starship"
     },
     {
       "s": "CNBC Tech",
@@ -40,7 +50,7 @@
       "m": "12. 16. PM 07:13",
       "ts": 1797448430000,
       "stocks": [],
-      "fullText": "See the fatal moment a Texas warehouse collapses"
+      "fullText": "New angle shows SpaceX first double catch of Starship"
     },
     {
       "s": "CNBC Tech",
